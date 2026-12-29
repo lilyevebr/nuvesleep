@@ -7,11 +7,17 @@ Tema Shopify em Liquid com uma prévia local, catálogo e arquivos de migração
 ## Instalação
 
 1. Envie [Nuve-tema.zip](downloads/Nuve-tema.zip) em **Loja virtual → Temas**. O arquivo **Download ZIP** do GitHub inclui o repositório inteiro e não serve para importar o tema.
-2. Importe [o CSV do catálogo](migracao/Nuve-produtos.csv) em **Produtos**. Os 21 produtos e 197 variantes entram como rascunho. Preserve os identificadores de URL para manter os layouts específicos.
+2. Importe [o CSV do catálogo](migracao/Nuve-produtos.csv) em **Produtos**. Os 21 produtos e 200 variantes entram como rascunho. Preserve os identificadores de URL para manter os layouts específicos.
 3. Revise preço, moeda, estoque e disponibilidade. Envie os [vídeos](migracao/videos) à biblioteca da Shopify e vincule cada um no editor.
 4. Siga o [guia de instalação](migracao/LEIA-ME.txt) e as [instruções dos kits](migracao/KITS.txt). Teste o carrinho e o checkout antes de publicar.
 
-O kit com estojo grátis começa desativado no tema. Configure e teste o desconto automático na Shopify antes de habilitar a oferta. O tema não cria regras de frete, descontos ou reservas de estoque.
+## Nebulizador V2
+
+[Abrir a V2 na prévia local](http://127.0.0.1:4173/products/nuve-nebuliser-v2) · [CSV só da V2](migracao/Nuve-V2.csv) · [Configurar os pacotes](migracao/KITS.txt)
+
+A V2 usa quatro variantes com preço próprio e uma linha por pacote no carrinho. Os SKUs determinam a composição dos pacotes. Configure o estoque de cada variante e a separação dos pedidos antes de vender. O CSV completo já inclui a V2. Se o produto já existe, revise as variantes no painel antes de importar.
+
+No nebulizador anterior, o kit com estojo grátis começa desativado no tema. Configure e teste o desconto automático na Shopify antes de habilitar a oferta. O tema não cria regras de frete, descontos ou reservas de estoque.
 
 ## Prévia local
 

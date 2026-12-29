@@ -5018,21 +5018,67 @@
       "variants": [
         {
           "id": 48378410336310,
-          "title": "Black",
-          "option1": "Black",
+          "title": "1 Nebulizer",
+          "option1": "1 Nebulizer",
           "option2": null,
           "option3": null,
-          "sku": "14:865#Black",
+          "sku": "NUVE-V2-1",
           "requires_shipping": true,
           "taxable": true,
-          "featured_image": {
-            "id": 41132544131126
-          },
+          "featured_image": null,
           "available": true,
-          "price": "59.95",
+          "price": "49.95",
           "grams": 199,
-          "compare_at_price": null,
+          "compare_at_price": "59.95",
           "position": 1
+        },
+        {
+          "id": 90000000000001,
+          "title": "2 Nebulizers",
+          "option1": "2 Nebulizers",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-V2-2",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "49.95",
+          "grams": 398,
+          "compare_at_price": "119.90",
+          "position": 2
+        },
+        {
+          "id": 90000000000002,
+          "title": "1 Nebulizer + 1 Case",
+          "option1": "1 Nebulizer + 1 Case",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-V2-1C",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "62.90",
+          "grams": 287,
+          "compare_at_price": "79.90",
+          "position": 3
+        },
+        {
+          "id": 90000000000003,
+          "title": "2 Nebulizers + 2 Cases",
+          "option1": "2 Nebulizers + 2 Cases",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-V2-2C",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "62.90",
+          "grams": 574,
+          "compare_at_price": "159.80",
+          "position": 4
         }
       ],
       "images": [
@@ -5116,10 +5162,13 @@
       ],
       "options": [
         {
-          "name": "Color",
+          "name": "Pack",
           "position": 1,
           "values": [
-            "Black"
+            "1 Nebulizer",
+            "2 Nebulizers",
+            "1 Nebulizer + 1 Case",
+            "2 Nebulizers + 2 Cases"
           ]
         }
       ]

@@ -1,4 +1,4 @@
-<div class="nv-product nv-wrap">{% render 'gallery', product: product, settings: settings %}<div class="nv-info"><h1>Nuve Nebulizer - Quiet Relief in a minute, Breathe Easy at Home</h1><div class="nv-rating"><span>★★★★★</span> (7,539 Verified Reviews)</div><ul class="nrr-hl">
+<a class="nv-skip" href="#nuve-offer">Skip to product information</a><div class="nv-product nv-wrap nk-product nv-v2">{% render 'gallery', product: product, settings: settings %}<div class="nv-info"><h1>Nuve Nebulizer - Quiet Relief in a minute, Breathe Easy at Home</h1><div class="nv-rating"><span>★★★★★</span> (7,539 Verified Reviews)</div><ul class="nrr-hl">
 <li class="nrr-hl__item">
 <span aria-hidden="true" class="nrr-hl__ico">
 <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 12c2-4 6-7 8-7s6 3 8 7c-2 4-6 7-8 7s-6-3-8-7z"></path><circle cx="12" cy="12" r="2.2"></circle></svg>
@@ -60,7 +60,7 @@
     line-height: 1.4;
     white-space: normal;
   }
-</style>{% render 'purchase', product: product, settings: settings %}<div class="nuve-reassure">
+</style>{% render 'nuve-v2', product: product, settings: settings, offer_catalog: offer_catalog %}<div class="nuve-reassure">
 <p class="nuve-reassure__urgency">High demand — order today</p>
 <p class="nuve-reassure__trial">30-day trial — love it or your money back</p>
 </div><style>
@@ -80,18 +80,7 @@
     font-weight: 700;
     color: #4E6A9A;
   }
-</style><div class="product-info__image-block product-info__image-block--mobile-alignment always-display" style="
-    --image-width:100%;
-    --image-alignment:center;
-    --mobile-image-alignment:center;
-    --border-radius:0.0rem;
-    margin-top: 1.5rem;
-    margin-bottom: 1.5rem;
-  ">
-<div class="media media--transparent ratio" style="--ratio-percent: 7.246376811594203%">
-<img alt="" height="109" loading="lazy" src="{{ 'nuve-26199484c505.svg' | asset_url }}" width="1500"/>
-</div>
-</div>{% if settings.show_sale %}<section aria-label="HOLIDAY SALE: 57% OFF" class="nho" data-tz="America/New_York">
+</style>{% if shop.enabled_payment_types.size > 0 %}<div class="nv-payment" aria-label="Payment methods">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</div>{% endif %}{% if settings.show_sale %}<section aria-label="HOLIDAY SALE: 57% OFF" class="nho" data-tz="America/New_York">
 <span aria-hidden="true" class="nho__snow">
 <span style="--x:4%;--d:9s;--w:-2s;--z:3px"></span>
 <span style="--x:12%;--d:12s;--w:-7s;--z:2px"></span>
@@ -265,14 +254,14 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   document.addEventListener('shopify:section:load', run);
 })();
-</script>{% endif %}{% if settings.videos %}<div class="nuve-trust-video-section" id="nuve-trust-video-template--24039714783286__main">
+</script>{% endif %}{% if settings.videos and settings.clip5 != blank and settings.clip4 != blank and settings.clip1 != blank %}<div class="nuve-trust-video-section" id="nuve-trust-video-template--24039714783286__main">
 <div class="nuve-trust-video-heading">
 <p>Real families, real routines</p>
 </div>
 <div class="nuve-video-slider-wrapper">
 <div class="nuve-video-slider"><div class="nuve-video-slide">
 <div class="nuve-video-slide-inner">
-<video class="nuve-video-el" loop="" muted="" playsinline="" preload="metadata" src="{{ settings.clip5.sources | where: 'format', 'mp4' | map: 'url' | last }}"></video>
+<video class="nuve-video-el" tabindex="0" role="button" aria-label="Play video" aria-pressed="false" loop="" muted="" playsinline="" preload="metadata" src="{{ settings.clip5.sources | where: 'format', 'mp4' | map: 'url' | last }}"></video>
 <div class="nuve-video-play-icon">
 <svg height="18" role="presentation" viewBox="0 0 16 16" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
@@ -281,7 +270,7 @@
 </div>
 </div><div class="nuve-video-slide">
 <div class="nuve-video-slide-inner">
-<video class="nuve-video-el" loop="" muted="" playsinline="" preload="metadata" src="{{ settings.clip4.sources | where: 'format', 'mp4' | map: 'url' | last }}"></video>
+<video class="nuve-video-el" tabindex="0" role="button" aria-label="Play video" aria-pressed="false" loop="" muted="" playsinline="" preload="metadata" src="{{ settings.clip4.sources | where: 'format', 'mp4' | map: 'url' | last }}"></video>
 <div class="nuve-video-play-icon">
 <svg height="18" role="presentation" viewBox="0 0 16 16" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
@@ -290,7 +279,7 @@
 </div>
 </div><div class="nuve-video-slide">
 <div class="nuve-video-slide-inner">
-<video class="nuve-video-el" loop="" muted="" playsinline="" preload="metadata" src="{{ settings.clip1.sources | where: 'format', 'mp4' | map: 'url' | last }}"></video>
+<video class="nuve-video-el" tabindex="0" role="button" aria-label="Play video" aria-pressed="false" loop="" muted="" playsinline="" preload="metadata" src="{{ settings.clip1.sources | where: 'format', 'mp4' | map: 'url' | last }}"></video>
 <div class="nuve-video-play-icon">
 <svg height="18" role="presentation" viewBox="0 0 16 16" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
@@ -462,6 +451,16 @@
     videos.forEach(function (video) {
       var icon = video.parentElement.querySelector('.nuve-video-play-icon');
 
+      video.addEventListener('keydown', function(e){
+        if(e.key==='Enter'||e.key===' '){e.preventDefault();video.click();}
+      });
+      function reflectPlayback(){
+        icon.classList.toggle('playing',!video.paused);
+        video.setAttribute('aria-pressed',String(!video.paused));
+        video.setAttribute('aria-label',video.paused?'Play video':'Pause video');
+      }
+      video.addEventListener('play',reflectPlayback);
+      video.addEventListener('pause',reflectPlayback);
       video.addEventListener('click', function () {
         if (video.paused) {
           videos.forEach(function (v) {
@@ -470,8 +469,7 @@
               v.parentElement.querySelector('.nuve-video-play-icon').classList.remove('playing');
             }
           });
-          video.play();
-          icon.classList.add('playing');
+          video.play().catch(reflectPlayback);
         } else {
           video.pause();
           icon.classList.remove('playing');

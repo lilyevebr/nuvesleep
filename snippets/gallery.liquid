@@ -1,6 +1,17 @@
 
 {% assign chosen = product.selected_variant.featured_image | default: product.featured_image %}
 <div class="nv-gallery" data-gallery>
-{% if chosen != blank %}<div class="nv-cover">{{ chosen | image_url: width: 1600 | image_tag: loading: 'eager', widths: '480,750,1000,1400,1600', sizes: '(min-width: 900px) 52vw, 100vw' }}</div>
-<div class="nk-gallery"><button type="button" data-prev aria-label="Slide left" disabled>‹</button><div class="nv-thumbs">{% for photo in product.images %}<button type="button" data-src="{{ photo | image_url: width: 1600 }}" data-img="{{ photo.id }}" aria-pressed="{% if photo == chosen %}true{% else %}false{% endif %}" aria-label="Photo {{ forloop.index }}">{{ photo | image_url: width: 200 | image_tag: loading: 'lazy' }}</button>{% endfor %}</div><button type="button" data-next aria-label="Slide right">›</button></div>
+{% if chosen != blank %}<div class="nv-cover">{{ chosen | image_url: width: 1600 | image_tag: loading: 'eager', widths: '480,750,1000,1400,1600', sizes: '(min-width: 900px) 52vw, 100vw' }}
+{% if product.handle == 'nuve-nebuliser-v2' %}
+<button type="button" data-zoom aria-label="Enlarge photo"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M10 6v8m-4-4h8m1 5 6 6"/></svg></button>
+{% endif %}</div>
+{% if product.handle == 'nuve-nebuliser-v2' %}
+<dialog class="nv-zoom" aria-label="Product photos">
+<button type="button" data-close-photo aria-label="Close photo">×</button>
+{{ chosen | image_url: width: 1600 | image_tag: loading: 'lazy' }}
+<button type="button" data-prev aria-label="Previous photo">‹</button>
+<button type="button" data-next aria-label="Next photo">›</button>
+</dialog>
+{% endif %}
+<div class="nk-gallery"><button type="button" data-prev aria-label="Slide left" disabled>‹</button><div class="nv-thumbs">{% for photo in product.images %}<button type="button" data-src="{{ photo | image_url: width: 1600 }}" data-img="{{ photo.id }}" aria-pressed="{% if photo.id == chosen.id %}true{% else %}false{% endif %}" aria-label="Photo {{ forloop.index }}">{{ photo | image_url: width: 200 | image_tag: loading: 'lazy' }}</button>{% endfor %}</div><button type="button" data-next aria-label="Slide right">›</button></div>
 {% else %}{{ 'product-1' | placeholder_svg_tag }}{% endif %}</div>

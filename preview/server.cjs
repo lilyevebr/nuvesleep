@@ -109,13 +109,17 @@ http.createServer(async(req,res)=>{
  if(path==='/cart'&&req.method==='POST')return send('Prévia local. Checkout desativado.');
  const countDevice=[...lineItems.values()].filter(l=>l.role==='device').reduce((n,l)=>n+l.quantity,0);
  const items=[...lineItems.values()].map(({x,v,quantity,key,role})=>({
-    key,quantity,product:x,variant:v,variant_id:v.id,title:x.title,image:x.featured_image,url:x.url,properties:{_nuve_gift:role},
+    key,quantity,product:x,variant:v,variant_id:v.id,title:x.title,image:x.featured_image,url:x.url+'?variant='+v.id,properties:{_nuve_gift:role},
     original_price:v.price,original_line_price:v.price*quantity,final_line_price:v.price*(role==='case'?Math.max(0,quantity-countDevice):quantity)
  }));
  const cart={items,item_count:items.reduce((n,l)=>n+l.quantity,0),total_price:items.reduce((n,l)=>n+l.final_line_price,0),total_discount:items.reduce((n,l)=>n+l.original_line_price-l.final_line_price,0)};
  const ctx={cart,shop:{name:'Nuve',customer_accounts_enabled:false,enabled_payment_types:icons,policies:pol,domain:'Nuve'},routes:{root_url:'/',search_url:'/search',cart_url:'/cart',all_products_collection_url:'/collections/all'},collections:{bestsellers:{url:'/collections/bestsellers'}}};
  let item=Object.values(catalog).find(x=>x.url===path||'/'+x.id+'.html'===path),key='index';
- if(item)key='product';
+ if(item){
+   key='product';
+   const selected=item.variants.find(v=>v.id===Number(u.searchParams.get('variant')));
+   if(selected)item={...item,selected_variant:selected,selected_or_first_available_variant:selected};
+ }
  else if(path.startsWith('/collections/')||path==='/collection.html'){
    key='collection';const isBest=path.endsWith('bestsellers'),sort=u.searchParams.get('sort_by');
    const list=visible.filter(x=>!isBest||best.includes(x.handle));

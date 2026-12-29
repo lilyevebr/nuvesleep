@@ -1,3 +1,48 @@
+NUVE  /  Oferta V2
+/products/nuve-nebuliser-v2
+
+A loja original usa o aplicativo Kaching. A reconstrução usa quatro variantes
+de um produto, cada uma com preço e estoque próprios. Uma unidade no carrinho
+corresponde a um pacote. Confira o conteúdo na separação e na expedição.
+
+SKU             Pack                       Preço USD   Comparação USD
+NUVE-V2-1       1 Nebulizer                   49,95            59,95
+NUVE-V2-2       2 Nebulizers                  49,95           119,90
+NUVE-V2-1C      1 Nebulizer + 1 Case          62,90            79,90
+NUVE-V2-2C      2 Nebulizers + 2 Cases        62,90           159,80
+
+1. Use Nuve-produtos.csv para o catálogo completo OU Nuve-V2.csv para importar
+   somente a V2. Se o produto já existir, exporte uma cópia e edite as variantes
+   no painel, preservando o identificador nuve-nebuliser-v2. A opção chama-se
+   Pack. Confira os quatro SKUs, os nomes das variantes e os preços da tabela.
+   Não sobrescreva um produto em operação com o CSV de rascunhos.
+2. Confira as fotos, os pesos estimados e a disponibilidade na Loja virtual.
+   Os SKUs são novos. Configure o estoque e a separação de cada pacote. O tema
+   não desconta unidades de outros SKUs. Se os pacotes usam o mesmo estoque,
+   distribua o saldo entre eles ou configure uma integração de inventário.
+   Não ative outra promoção de segunda unidade grátis ou de estojo na V2.
+   Os três produtos com preço zero não participam desta oferta.
+3. A V2 exibe a opção dupla por padrão quando os dois pacotes sem estojos
+   estão disponíveis. Links com ?variant= abrem a variante escolhida.
+   O adicional aparece quando a respectiva variante tem estoque. Sem os
+   SKUs esperados ou com um pacote básico indisponível, o tema mostra
+   o seletor de variantes comum. Confira também se a oferta na foto de
+   capa continua válida quando faltar estoque ou os preços mudarem.
+4. O menu padrão aponta para a V2 quando o produto em destaque está em branco.
+   Selecione a V2 nesse campo para apontar também as chamadas da home para ela.
+   Um menu personalizado deve conter o link apropriado. Cadastre as políticas de
+   devolução e frete e o link de rastreio. Sem link, o tema usa a conta do cliente
+   quando disponível ou a página Contact. Configure os vídeos conforme LEIA-ME.txt.
+5. Antes de publicar, faça pedidos de teste das quatro variantes. Confira o SKU,
+   o preço final, a quantidade de pacotes, o frete, os cupons e o pagamento.
+   A compra acelerada usa o botão da Shopify. Os meios exibidos dependem
+   da loja e do cliente. A prévia local simula esse fluxo sem cobrar.
+   Para dois pacotes NUVE-V2-2C, espere US$ 125,80 antes de frete, impostos e
+   cupons, com quatro aparelhos e quatro estojos para enviar.
+
+https://shopify.dev/docs/storefronts/themes/product-merchandising/variants
+https://shopify.dev/docs/api/liquid/filters/payment_button
+
 NUVE  /  Kit do nebulizador e carrinho
 
 Produto em destaque

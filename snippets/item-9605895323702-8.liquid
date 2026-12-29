@@ -45,7 +45,7 @@
 </button>
 <div class="nuve-neb-faq__answer" data-nuve-neb-faq-panel="" id="nuve-neb-faq-p2">
 <div class="nuve-neb-faq__answer-inner">
-<p>You can request a return of the main device within 30 days of delivery, subject to our <a href="/policies/refund-policy">Return &amp; Refund Policy</a>. Contact {{ settings.support | escape }} before returning anything. Return shipping is generally your responsibility. Unsealed masks, mouthpieces, and other respiratory accessories are excluded, except for verified defects, damage on arrival, or incorrect items. Delivery times vary by destination; see our <a href="/policies/shipping-policy">Shipping Policy</a> for details.</p>
+<p>You can request a return of the main device within 30 days of delivery, subject to our <a href="{{ shop.refund_policy.url | default: '/policies/refund-policy' | escape }}">Return &amp; Refund Policy</a>. Contact <a href="mailto:{{ settings.support | escape }}">{{ settings.support | escape }}</a> before returning anything. Return shipping is generally your responsibility. Unsealed masks, mouthpieces, and other respiratory accessories are excluded, except for verified defects, damage on arrival, or incorrect items. Delivery times vary by destination; see our <a href="{{ shop.shipping_policy.url | default: '/policies/shipping-policy' | escape }}">Shipping Policy</a> for details.</p>
 </div>
 </div>
 </div>

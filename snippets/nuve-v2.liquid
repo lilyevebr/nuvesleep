@@ -1,0 +1,80 @@
+{% assign single = product.variants | where: 'sku', 'NUVE-V2-1' | first %}
+{% assign duo = product.variants | where: 'sku', 'NUVE-V2-2' | first %}
+{% assign single_case = product.variants | where: 'sku', 'NUVE-V2-1C' | first %}
+{% assign duo_case = product.variants | where: 'sku', 'NUVE-V2-2C' | first %}
+{% assign pouch = offer_catalog['justlang-storage-case-for-mesh-nebulizer-medical-handheld-humidifier-silent-inhaler-inhalator-atomizer-adult-child'] %}
+{% assign valid_packs = false %}
+{% if single.available and duo.available and product.variants.size == 4 and single_case != blank and duo_case != blank %}
+  {% if single_case.price >= single.price and duo_case.price >= duo.price %}{% assign valid_packs = true %}{% endif %}
+{% endif %}
+{% if product.selected_variant and product.selected_variant.available == false %}{% assign valid_packs = false %}{% endif %}
+{% if valid_packs %}
+  {% assign selected = product.selected_variant | default: duo %}
+  {% unless selected.available %}{% assign selected = duo %}{% endunless %}
+  <div id="nuve-offer" class="nk" data-v2 data-purchase tabindex="-1">
+    {% form 'product', product, class: 'nv-buy' %}
+      {{ form.errors | default_errors }}
+      <label class="nv-pack">Choose your pack
+        <select name="id" aria-label="Pack">
+          {% for variant in product.variants %}
+            <option value="{{ variant.id }}" data-total="{{ variant.price | money | escape }}" {% if variant.id == selected.id %}selected{% endif %} {% unless variant.available %}disabled{% endunless %}>{{ variant.title | escape }} · {{ variant.price | money }}{% unless variant.available %} · Sold out{% endunless %}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <input type="hidden" name="quantity" value="1">
+      <div data-options hidden>
+        <div class="nk-label">{% if duo.price == single.price %}BUY 1 GET 1 FREE{% else %}CHOOSE YOUR PACK{% endif %}</div>
+        {% for count in (1..2) %}
+          {% assign base = single %}
+          {% assign addon = single_case %}
+          {% if count == 2 %}{% assign base = duo %}{% assign addon = duo_case %}{% endif %}
+          {% assign regular = base.compare_at_price | default: base.price | at_least: base.price %}
+          {% assign saving = regular | minus: base.price %}
+          {% assign extra = addon.price | minus: base.price %}
+          {% assign before = addon.compare_at_price | default: addon.price | minus: regular %}
+          <div class="nk-box">
+            {% if count == 2 and duo.price == single.price %}<span class="nk-tag">BEST VALUE</span>{% endif %}
+            <label class="nk-choice">
+              <input type="radio" name="nuve-choice" value="{{ base.id }}" {% if selected.id == base.id or selected.id == addon.id %}checked{% endif %}>
+              <span>
+                {% if count == 1 %}<b>Nuve Nebulizer</b><small>Standard price</small>
+                {% else %}
+                  <b>{% if duo.price == single.price %}Buy 1, get 1 FREE!{% else %}2 Nebulizers{% endif %}</b>
+                  {% if saving > 0 %}<small class="nk-save">SAVE {{ saving | money }} ({{ saving | times: 100.0 | divided_by: regular | round }}% OFF)</small>{% endif %}
+                {% endif %}
+              </span>
+              <span class="nk-price"><b>{{ base.price | money }}</b>{% if saving > 0 %}<s>{{ regular | money }}</s>{% endif %}</span>
+            </label>
+            {% if addon.available %}
+              <label class="nk-extra">
+                <input type="checkbox" value="{{ addon.id }}" data-case {% if selected.id == addon.id %}checked{% endif %}>
+                {% if pouch.featured_image %}{{ pouch.featured_image | image_url: width: 100 | image_tag: alt: '' }}{% endif %}
+                <span>{% if count == 1 %}+ Carrying Case{% if before > extra and before > 0 %} {{ before | minus: extra | times: 100.0 | divided_by: before | round }}% OFF{% endif %}
+                {% elsif addon.price == single_case.price and duo.price == single.price %}+ Buy 1 Carrying Case get 1 FREE!
+                {% else %}+ 2 Carrying Cases{% endif %}</span>
+                <span class="nk-price">{{ extra | money }}{% if before > extra %}<s>{{ before | money }}</s>{% endif %}</span>
+              </label>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      <button type="submit" name="add" class="nk-add">ADD TO CART<span data-case-total></span></button>
+      <div role="alert" data-error></div>
+      {% if request.host != blank %}
+        <div class="nk-accelerated">{{ form | payment_button }}</div>
+      {% else %}
+        <div class="nk-quick">
+          <button type="submit" name="nuve-fast" class="nk-now">Buy it now</button>
+          <button type="submit" name="nuve-fast" class="nk-more">More payment options</button>
+        </div>
+      {% endif %}
+    {% endform %}
+  </div>
+  <div class="nk-sticky" hidden>
+    {% if product.featured_image %}{{ product.featured_image | image_url: width: 90 | image_tag }}{% endif %}
+    <span>{{ product.title | escape }}<br><span data-pack-total aria-live="polite">{{ selected.price | money }}</span></span>
+    <a class="nk-add" href="#nuve-offer">Choose bundle</a>
+  </div>
+{% else %}
+  <div id="nuve-offer" tabindex="-1">{% render 'purchase', product: product, settings: settings %}</div>
+{% endif %}

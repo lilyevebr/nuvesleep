@@ -10,7 +10,7 @@ O código editável está dentro de Nuve-tema.zip. A loja original não foi alte
 2. Catálogo
 Em Produtos > Importar, selecione Nuve-produtos.csv. Não marque a opção de substituir
 produtos com o mesmo identificador se quiser preservar produtos existentes. Confira a prévia.
-São 21 produtos e 197 variantes. O CSV importa em rascunho, sem saldo de estoque.
+São 21 produtos e 200 variantes. O CSV importa em rascunho, sem saldo de estoque.
 A loja original precisa manter as imagens acessíveis durante a importação. A Shopify copia as
 imagens das URLs públicas. Há 174 fotos distintas, com 183 associações no catálogo.
 Em fotos-catalogo há cópias locais ordenadas por produto para reposição manual.
@@ -24,7 +24,9 @@ aceitos porque a compra usa as variantes reais da loja.
 
 3. Vitrine e navegação
 Em Personalizar > Configurações do tema > Identidade Nuve, selecione o produto principal
-Nuve Nebulizer. Até ele estar disponível, os botões podem ir para o catálogo.
+Nuve Nebulizer ou Nuve Nebulizer V2 conforme o destino desejado na home.
+Para manter o link do menu na V2 e as chamadas da home no primeiro modelo, deixe
+a seleção em branco e disponibilize ambos. Leia KITS.txt antes de ativar a V2.
 Edite o logotipo, as cores, o e-mail, a empresa e o endereço. As oito seções da home
 podem ser reordenadas. Os títulos e alguns campos são editáveis no painel. Os textos
 restantes estão no código Liquid de sections e snippets. Mantenha o idioma inglês se desejar
@@ -55,7 +57,7 @@ não cria descontos. Revise ou desative a campanha em Identidade Nuve antes de p
 Revise as ofertas, depoimentos estáticos, números de avaliações, garantias, promessas
 de entrega, informações de saúde, direitos de uso e meios de pagamento exibidos.
 O kit do nebulizador em destaque foi reconstruído em Liquid. Consulte KITS.txt.
-ParcelPanel e promoções dos demais produtos precisam de configuração separada. O rastreamento leva ao contato até ser configurado no tema.
+Configure o rastreamento no tema. Sem link, ele abre a conta do cliente quando disponível ou a página Contact.
 Revise analytics, cookies, pixels, e-mail, checkout, impostos e frete no painel.
 Faça um pedido de teste e confira celular, desktop, carrinho, desconto, frete e checkout.
 
