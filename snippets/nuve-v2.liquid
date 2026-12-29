@@ -2,7 +2,6 @@
 {% assign duo = product.variants | where: 'sku', 'NUVE-V2-2' | first %}
 {% assign single_case = product.variants | where: 'sku', 'NUVE-V2-1C' | first %}
 {% assign duo_case = product.variants | where: 'sku', 'NUVE-V2-2C' | first %}
-{% assign pouch = offer_catalog['justlang-storage-case-for-mesh-nebulizer-medical-handheld-humidifier-silent-inhaler-inhalator-atomizer-adult-child'] %}
 {% assign valid_packs = false %}
 {% if single.available and duo.available and product.variants.size == 4 and single_case != blank and duo_case != blank %}
   {% if single_case.price >= single.price and duo_case.price >= duo.price %}{% assign valid_packs = true %}{% endif %}
@@ -48,7 +47,7 @@
             {% if addon.available %}
               <label class="nk-extra">
                 <input type="checkbox" value="{{ addon.id }}" data-case {% if selected.id == addon.id %}checked{% endif %}>
-                {% if pouch.featured_image %}{{ pouch.featured_image | image_url: width: 100 | image_tag: alt: '' }}{% endif %}
+                <img src="{{ 'nuve-v2-case.webp' | asset_url }}" alt="" width="34" height="34">
                 <span>{% if count == 1 %}+ Carrying Case{% if before > extra and before > 0 %} {{ before | minus: extra | times: 100.0 | divided_by: before | round }}% OFF{% endif %}
                 {% elsif addon.price == single_case.price and duo.price == single.price %}+ Buy 1 Carrying Case get 1 FREE!
                 {% else %}+ 2 Carrying Cases{% endif %}</span>
