@@ -1,4 +1,4 @@
-{% assign nuve_product = settings.featured | default: all_products['mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier'] %}
+{% assign nuve_product = settings.featured | default: all_products['nuve-nebuliser-v2'] %}
 {% assign nuve_link = nuve_product.url | default: routes.all_products_collection_url %}
 <section class="shopify-section section" id="shopify-section-template--24039712817206__custom_liquid_NkkwEa"><style>.section-template--24039712817206__custom_liquid_NkkwEa-padding {
     padding-top: calc(0px * 0.75);
@@ -20,7 +20,7 @@
 <span aria-hidden="true" class="nuve-nh__stars">★★★★★</span>
 <span><strong>7,539</strong> customer reviews</span>
 </p>
-<p class="nuve-nh__eyebrow">NUVE NEBULIZER</p>
+<p class="nuve-nh__eyebrow">{{ nuve_product.title | default: 'Nuve Nebulizer V2' | upcase | escape }}</p>
 <h1 class="nuve-nh__title">{{ section.settings.heading | escape }}<br>{{ section.settings.line | escape }}</h1>
 </div>
 <div class="nuve-nh__media">

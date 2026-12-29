@@ -1,4 +1,4 @@
-{% assign nuve_product = settings.featured | default: all_products['mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier'] %}
+{% assign nuve_product = settings.featured | default: all_products['nuve-nebuliser-v2'] %}
 {% assign nuve_link = nuve_product.url | default: routes.all_products_collection_url %}
 <section class="shopify-section section" id="shopify-section-template--24039712817206__custom_liquid_ReviewsCarousel"><style>.section-template--24039712817206__custom_liquid_ReviewsCarousel-padding {
     padding-top: calc(0px * 0.75);
@@ -21,13 +21,17 @@
 <p>A quieter, simpler routine starts with NUVE.</p>
 </header>
 <article class="nuve-nb__card">
-<a aria-hidden="true" class="nuve-nb__image" href="{{ nuve_link }}" tabindex="-1"><img alt="Nuve Nebulizer" height="900" loading="lazy" src="{{ 'nuve-99772b3632e3.webp' | asset_url }}" width="900"/>
+<a aria-hidden="true" class="nuve-nb__image" href="{{ nuve_link }}" tabindex="-1">{% if nuve_product.featured_image %}
+  {{ nuve_product.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', alt: nuve_product.title }}
+{% else %}
+  <img alt="Nuve Nebulizer" height="900" loading="lazy" src="{{ 'nuve-99772b3632e3.webp' | asset_url }}" width="900"/>
+{% endif %}
 </a>
 <div class="nuve-nb__body">
 <p class="nuve-nb__category">PORTABLE MESH NEBULIZER</p>
 <h3>
 <a href="{{ nuve_link }}">
-            Nuve Nebulizer
+            {{ nuve_product.title | default: 'Nuve Nebulizer V2' | escape }}
           </a>
 </h3>
 <p class="nuve-nb__reviews">
@@ -39,7 +43,7 @@
           at home or on the go.
         </p>
 <p class="nuve-nb__price">
-<strong>{% if nuve_product != blank %}{{ nuve_product.price | money }}{% else %}$44.95{% endif %}</strong>
+{% if nuve_product != blank %}<strong>{{ nuve_product.price | money }}</strong>{% endif %}
 </p>
 <a class="nuve-nb__button" href="{{ nuve_link }}">
           Shop NUVE Nebulizer

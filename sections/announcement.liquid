@@ -1,4 +1,4 @@
-{% assign nuve_product = settings.featured | default: all_products['mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier'] %}
+{% assign nuve_product = settings.featured | default: all_products['nuve-nebuliser-v2'] %}
 {% assign nuve_link = nuve_product.url | default: routes.all_products_collection_url %}
 {% if product.handle == 'nuve-nebuliser-v2' %}{% assign nuve_link = '#nuve-offer' %}{% endif %}
 {% if settings.show_sale %}<section class="shopify-section shopify-section-group-header-group section" id="shopify-section-sections--24039692304438__custom_liquid_EfxBVT"><style>.section-sections--24039692304438__custom_liquid_EfxBVT-padding {

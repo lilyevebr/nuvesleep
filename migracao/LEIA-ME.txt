@@ -23,10 +23,10 @@ Produtos com outros identificadores abrem no modelo genérico. Novos IDs da Shop
 aceitos porque a compra usa as variantes reais da loja.
 
 3. Vitrine e navegação
-Em Personalizar > Configurações do tema > Identidade Nuve, selecione o produto principal
-Nuve Nebulizer ou Nuve Nebulizer V2 conforme o destino desejado na home.
-Para manter o link do menu na V2 e as chamadas da home no primeiro modelo, deixe
-a seleção em branco e disponibilize ambos. Leia KITS.txt antes de ativar a V2.
+O Nuve Nebulizer V2 é o produto principal. Para abrir a V2 pelos botões da home,
+publique o produto no canal Loja virtual com o identificador nuve-nebuliser-v2.
+Em Personalizar > Configurações do tema > Identidade Nuve, o campo Produto em destaque
+permite trocar esse destino. Leia KITS.txt antes de ativar a oferta.
 Edite o logotipo, as cores, o e-mail, a empresa e o endereço. As oito seções da home
 podem ser reordenadas. Os títulos e alguns campos são editáveis no painel. Os textos
 restantes estão no código Liquid de sections e snippets. Mantenha o idioma inglês se desejar

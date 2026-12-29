@@ -28,8 +28,8 @@ NUVE-V2-2C      2 Nebulizers + 2 Cases        62,90           159,80
    SKUs esperados ou com um pacote básico indisponível, o tema mostra
    o seletor de variantes comum. Confira também se a oferta na foto de
    capa continua válida quando faltar estoque ou os preços mudarem.
-4. O menu padrão aponta para a V2 quando o produto em destaque está em branco.
-   Selecione a V2 nesse campo para apontar também as chamadas da home para ela.
+4. A V2 é o produto principal da loja. O menu padrão, a faixa promocional
+   e as chamadas de compra da página inicial apontam para ela.
    Um menu personalizado deve conter o link apropriado. Cadastre as políticas de
    devolução e frete e o link de rastreio. Sem link, o tema usa a conta do cliente
    quando disponível ou a página Contact. Configure os vídeos conforme LEIA-ME.txt.
@@ -45,9 +45,9 @@ https://shopify.dev/docs/api/liquid/filters/payment_button
 
 NUVE  /  Kit do nebulizador e carrinho
 
-Produto em destaque
+Modelo anterior
 /products/mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier
-Esta página é a que abre pelos botões da página inicial. O produto V2 é outro item.
+A oferta a seguir vale apenas para o modelo anterior e não se aplica à V2.
 
 Como ativar a oferta na nova loja
 1. Importe Nuve-tema.zip como tema de teste e confira os produtos em Nuve-produtos.csv.
@@ -81,7 +81,7 @@ Como ativar a oferta na nova loja
    os acessórios. No pedido unitário, a loja pode exibir o pagamento acelerado nativo.
    Shop Pay, cupons e checkout real dependem do painel. O botão roxo da prévia é uma
    simulação sem pagamento. O formulário promocional externo de boas-vindas depende do app.
-   Os kits do produto em destaque não exigem Kaching. Não sobreponha outro seletor.
+   Os kits do modelo anterior não exigem Kaching. Não sobreponha outro seletor.
    O formulário de kit está em snippets/nuve-kit.liquid. O carrinho está em sections/cart.liquid.
    Estilos em assets/nuve-kits.css e ações em assets/nuve.js.
 
