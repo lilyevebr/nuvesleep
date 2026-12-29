@@ -1,0 +1,23 @@
+{% assign nuve_product = settings.featured | default: all_products['mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier'] %}
+{% assign nuve_link = nuve_product.url | default: routes.all_products_collection_url %}
+<div class="nv-page">{% case page.handle %}
+{% when 'contact' %}<div class="nv-wrap nv-narrow"><h1>{{ page.title | escape }}</h1>{{ page.content }}{% render 'contact' %}</div>
+{% when 'about-us' %}
+{% render 'page-about-us0', nuve_link: nuve_link %}
+{% render 'page-about-us1', nuve_link: nuve_link %}
+{% render 'page-about-us2', nuve_link: nuve_link %}
+{% render 'page-about-us3', nuve_link: nuve_link %}
+{% render 'page-about-us4', nuve_link: nuve_link %}
+{% render 'page-about-us5', nuve_link: nuve_link %}
+{% render 'page-about-us6', nuve_link: nuve_link %}
+{% when 'metabofit-lc' %}
+{% render 'page-metabofit-lc0', nuve_link: nuve_link %}
+{% when 'nebuliser-guide' %}
+{% render 'page-nebuliser-guide0', nuve_link: nuve_link %}
+{% else %}<article class="nv-narrow nv-wrap"><h1>{{ page.title | escape }}</h1>{{ page.content }}</article>{% endcase %}</div>
+{% schema %}
+{
+  "name": "Página",
+  "settings": []
+}
+{% endschema %}

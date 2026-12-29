@@ -1,0 +1,1 @@
+<a class="nv-logo" href="{{ routes.root_url }}">{% if settings.logo != blank %}{{ settings.logo | image_url: width: 400 | image_tag: alt: shop.name }}{% else %}<img src="{{ 'nuve-db43e8e865d0.webp' | asset_url }}" alt="Nuve" width="80" height="54">{% endif %}</a>

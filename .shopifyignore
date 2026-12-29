@@ -1,0 +1,8 @@
+preview/**
+migracao/**
+downloads/**
+node_modules/**
+README.md
+package*.json
+.gitignore
+.gitattributes

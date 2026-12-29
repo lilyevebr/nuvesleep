@@ -1,0 +1,5 @@
+
+<a class="nv-card" href="{{ item.url }}">
+{% if item.featured_image %}{{ item.featured_image | image_url: width: 720 | image_tag: loading: 'lazy' }}{% endif %}
+<strong>{{ item.title | escape }}</strong>
+{% if item.price %}<span>{{ item.price | money }} {% unless item.available %} · Sold out{% endunless %}</span>{% endif %}</a>

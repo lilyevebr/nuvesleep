@@ -1,0 +1,9 @@
+<div class="nv-wrap nv-list"><h1>{{ blog.title | escape }}</h1>{% paginate blog.articles by 20 %}<div class="nv-grid">
+{% for item in blog.articles %}{% render 'card', item: item %}{% else %}<p>No results</p>{% endfor %}</div>
+{% if paginate.pages > 1 %}{{ paginate | default_pagination }}{% endif %}{% endpaginate %}</div>
+{% schema %}
+{
+  "name": "Blog",
+  "settings": []
+}
+{% endschema %}

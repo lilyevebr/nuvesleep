@@ -1,0 +1,15 @@
+
+{% assign selected = product.selected_or_first_available_variant | default: product.variants.first %}
+<div class="nv-purchase" data-purchase>
+<div class="nv-price"><strong data-price>{{ selected.price | money }}</strong> <s data-old>{% if selected.compare_at_price > selected.price %}{{ selected.compare_at_price | money }}{% endif %}</s></div>
+{% form 'product', product, class: 'nv-buy' %}
+{{ form.errors | default_errors }}
+<label {% if product.variants.size == 1 %}hidden{% endif %}>Choose your option
+<select name="id" aria-label="Variant">
+{% for option in product.variants %}
+<option value="{{ option.id }}" data-image="{{ option.featured_image.id }}" data-price="{{ option.price | money | escape }}" data-old="{% if option.compare_at_price > option.price %}{{ option.compare_at_price | money | escape }}{% endif %}" {% if option.id == selected.id %}selected{% endif %} {% unless option.available %}disabled{% endunless %}>{{ option.title | escape }} · {{ option.price | money }}{% unless option.available %} · Sold out{% endunless %}</option>
+{% endfor %}</select></label>
+<div class="nv-action"><input name="quantity" aria-label="Quantity" type="number" min="1" step="1" value="1" required>
+<button type="submit" name="add" class="nv-btn" {% unless selected.available %}disabled{% endunless %}>{% if selected.available %}Add to cart{% else %}Sold out{% endif %}</button></div>
+<div role="alert" data-error></div>
+{% endform %}</div>

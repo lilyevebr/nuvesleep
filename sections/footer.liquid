@@ -1,0 +1,21 @@
+
+<footer class="nv-foot"><div class="nv-wrap"><h2>Quick links</h2><nav>
+{% if section.settings.menu != blank %}{% for link in section.settings.menu.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% endfor %}
+{% else %}<a href="{{ routes.search_url }}">Search</a><a href="{{ settings.tracking | default: '/pages/contact' }}">Track Your Order</a><a href="/pages/contact">Contact</a>
+{% for policy in shop.policies %}{% if policy.body != blank %}<a href="{{ policy.url }}">{{ policy.title | escape }}</a>{% endif %}{% endfor %}
+<a href="/pages/about-us">About Us</a>{% endif %}</nav>
+<div class="nv-payment">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</div>
+<small>© {{ 'now' | date: '%Y' }}, {{ shop.name | escape }}</small></div></footer>
+<div class="nv-legal">{{ settings.company | escape }}<br>{{ settings.address | escape }}<br><a href="mailto:{{ settings.support | escape }}">{{ settings.support | escape }}</a></div>
+{% schema %}
+{
+  "name": "Rodapé",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,64 @@
+{% assign limit_cents = settings.nuve_threshold | at_least: 1 | times: 100 %}
+{% assign remaining = limit_cents | minus: cart.total_price %}
+{% assign progress = cart.total_price | times: 100.0 | divided_by: limit_cents | at_most: 100 %}
+{% assign savings = cart.total_discount %}
+{% assign kit_issue = false %}
+{% assign has_device = false %}
+<div class="nc" data-lines data-count="{{ cart.item_count }}">
+<h1>Cart • {{ cart.item_count }} {% if cart.item_count == 1 %}item{% else %}items{% endif %}</h1>
+{% if cart.item_count == 0 %}
+<div class="nc-blank"><h2>Your cart is empty</h2><a class="nv-btn" href="{{ routes.all_products_collection_url }}">Continue shopping</a></div>
+{% else %}
+<div class="nc-main">
+{% if settings.nuve_timer %}<div class="nc-timer">Cart reserved for <span data-countdown>05:00</span></div>{% endif %}
+<div class="nc-goal">
+{% if remaining > 0 %}You're <b>{{ remaining | money }}</b> away from {% else %}You've unlocked {% endif %}<strong>FREE SHIPPING</strong>
+<div class="nc-track"><i style="width:{{ progress }}%"><svg viewBox="0 0 24 24"><path d="M2 6h12v11H8m-4 0H2V6m12 4h4l4 5v2h-2m-4 0h-2"/><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></svg></i></div></div>
+{% for item in cart.items %}
+{% if item.product.handle == 'mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier' %}{% assign has_device = true %}{% endif %}
+{% if item.properties._nuve_gift == 'case' and item.final_line_price > 0 %}{% assign kit_issue = true %}{% endif %}
+{% assign original = item.variant.compare_at_price | default: item.original_price | at_least: item.original_price | times: item.quantity %}
+{% assign discount = original | minus: item.final_line_price %}
+{% if item.product.handle == 'mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier' %}{% assign extra_saved = original | minus: item.original_line_price %}{% assign savings = savings | plus: extra_saved %}{% endif %}
+<article class="nc-row" data-line="{{ item.key | escape }}" data-qty="{{ item.quantity }}" data-role="{{ item.properties._nuve_gift | escape }}" data-sku="{{ item.variant_id }}">
+<a class="nc-pic" href="{{ item.url }}">{% if item.image %}{{ item.image | image_url: width: 160 | image_tag }}{% endif %}</a>
+<a class="nc-title" href="{{ item.url }}">{{ item.product.title | escape }}{% if item.product.variants.size > 1 %} · {{ item.variant.title | escape }}{% endif %}</a>
+<button type="button" class="nc-trash" data-step="delete" aria-label="Remove {{ item.title | escape }}"><svg viewBox="0 0 24 24"><path d="M2 6h20M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/></svg></button>
+<div class="nc-qty">
+<button type="button" data-step="-1" aria-label="Decrease quantity for {{ item.title | escape }}" {% if item.quantity == 1 %}disabled{% endif %}>−</button>
+<input aria-label="Quantity for {{ item.title | escape }}" type="number" min="1" max="999" value="{{ item.quantity }}">
+<button type="button" data-step="1" aria-label="Increase quantity for {{ item.title | escape }}">+</button></div>
+<div class="nc-price">{% if discount > 0 %}<s>{{ original | money }}</s>{% endif %}
+{% if item.final_line_price == 0 %}<strong>FREE GIFT</strong>{% else %}<b>{{ item.final_line_price | money }}</b>{% endif %}
+{% if discount > 0 %}<small>Save {{ discount | money | remove: '.00' }}</small>{% endif %}</div>
+</article>
+{% endfor %}
+{% assign suggestion = all_products['nuve-nebuliser-replacement-head'] %}
+{% for item in cart.items %}{% if item.product.handle == suggestion.handle %}{% assign has_device = false %}{% endif %}{% endfor %}
+{% assign head = suggestion.selected_or_first_available_variant %}
+{% if has_device and head.available %}
+<div class="nk-label">Add to your order</div>
+<div class="nc-offer"><a href="{{ suggestion.url }}">{{ suggestion.featured_image | image_url: width: 130 | image_tag }}</a>
+<div><a href="{{ suggestion.url }}">{{ suggestion.title | escape }}</a><div>
+{% if head.compare_at_price > head.price %}<s>{{ head.compare_at_price | money }}</s>{% endif %}
+<b>{{ head.price | money }}</b>
+{% if head.compare_at_price > head.price %}<em>{{ head.compare_at_price | minus: head.price | times: 100.0 | divided_by: head.compare_at_price | round }}% OFF</em>{% endif %}</div>
+{% if remaining > 0 %}<small>🚚 {% if remaining > head.price %}Then only <b>{{ remaining | minus: head.price | money }}</b> from FREE shipping{% else %}Unlocks FREE shipping{% endif %}</small>{% endif %}</div>
+<button type="button" data-upsell="{{ head.id }}">Add</button></div>
+{% endif %}
+</div>
+<div class="nc-end">
+{% if kit_issue %}<div role="alert" data-gift-error>The case discount hasn't applied. Please remove the case or review your discount before checkout.</div>{% endif %}
+<details><summary>Have a discount code?</summary>
+<form class="nc-code"><input type="text" name="code" placeholder="Enter discount code" aria-label="Discount code" required><button type="submit">ADD</button></form></details>
+{% for deal in cart.cart_level_discount_applications %}<small>{{ deal.title | escape }} −{{ deal.total_allocated_amount | money }}</small>{% endfor %}
+<div role="status" data-note></div>
+{% if savings > 0 %}<div class="nc-sum">Savings <b>−{{ savings | money }}</b></div>{% endif %}
+<div class="nc-sum nc-total">Subtotal <b>{{ cart.total_price | money }}</b></div>
+<form class="nc-finish" method="post" action="{{ routes.cart_url }}"><button class="nc-pay" name="checkout" type="submit" {% if kit_issue %}disabled{% endif %}>Check out</button></form>
+<div class="nc-cards">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</div>
+</div>
+{% endif %}</div>
+{% schema %}
+{"name":"Carrinho","settings":[]}
+{% endschema %}

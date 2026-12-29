@@ -1,0 +1,6 @@
+
+{% form 'contact' %}{% if form.posted_successfully? %}Thanks for contacting us.{% endif %}{{ form.errors | default_errors }}
+<label>Name<input name="contact[name]" autocomplete="name"></label>
+<label>Email<input type="email" name="contact[email]" autocomplete="email" required></label>
+<label>Message<textarea name="contact[body]" rows="6" required></textarea></label>
+<button class="nv-btn" type="submit">Send</button>{% endform %}

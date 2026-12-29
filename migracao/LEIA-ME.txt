@@ -1,0 +1,72 @@
+NUVE   /   Instalação na nova loja Shopify
+
+Abra também KITS.txt para ativar a promoção do nebulizador e configurar frete e descontos.
+
+1. Tema
+Envie somente Nuve-tema.zip em Loja virtual > Temas > Importar tema > Fazer upload de arquivo ZIP.
+Deixe o tema na biblioteca enquanto testa. Consulte a pasta migracao para importar o catálogo.
+O código editável está dentro de Nuve-tema.zip. A loja original não foi alterada.
+
+2. Catálogo
+Em Produtos > Importar, selecione Nuve-produtos.csv. Não marque a opção de substituir
+produtos com o mesmo identificador se quiser preservar produtos existentes. Confira a prévia.
+São 21 produtos e 197 variantes. O CSV importa em rascunho, sem saldo de estoque.
+A loja original precisa manter as imagens acessíveis durante a importação. A Shopify copia as
+imagens das URLs públicas. Há 174 fotos distintas, com 183 associações no catálogo.
+Em fotos-catalogo há cópias locais ordenadas por produto para reposição manual.
+
+Confira os preços em dólar, a moeda da loja, impostos, SKU, peso, estoque, locais,
+frete e disponibilidade. Ative o canal Loja virtual e mude para Ativo apenas os itens revisados.
+Mantenha os três brindes de preço zero em rascunho até configurar as regras dos kits.
+Mantenha os identificadores de URL (Handle). Eles selecionam os layouts específicos no tema.
+Produtos com outros identificadores abrem no modelo genérico. Novos IDs da Shopify são
+aceitos porque a compra usa as variantes reais da loja.
+
+3. Vitrine e navegação
+Em Personalizar > Configurações do tema > Identidade Nuve, selecione o produto principal
+Nuve Nebulizer. Até ele estar disponível, os botões podem ir para o catálogo.
+Edite o logotipo, as cores, o e-mail, a empresa e o endereço. As oito seções da home
+podem ser reordenadas. Os títulos e alguns campos são editáveis no painel. Os textos
+restantes estão no código Liquid de sections e snippets. Mantenha o idioma inglês se desejar
+reproduzir a captura. Em colecoes.txt estão os produtos por coleção e as tags que o CSV
+inclui para criar as coleções automáticas. Configure os menus no cabeçalho e rodapé.
+Bestsellers usa o catálogo completo até existir uma coleção com o identificador bestsellers.
+
+4. Páginas e políticas
+Em Loja virtual > Páginas, crie estas páginas com o modelo padrão e os identificadores abaixo.
+O tema reconhece cada identificador automaticamente.
+• Contact   /pages/contact   — formulário nativo. O conteúdo da página é opcional.
+• About Us   /pages/about-us
+• NUVE Nebuliser User Guide   /pages/nebuliser-guide
+• About Metabofit LC   /pages/metabofit-lc
+Para as três últimas, o conteúdo é carregado dos snippets page-*. Revise os textos e links.
+A pasta politicas contém cópias HTML públicas de referência. Revise os dados e cadastre as
+políticas em Configurações > Políticas. Configure a privacidade e a página de preferências
+na nova loja. Não copie automaticamente políticas ou dados da outra empresa.
+
+5. Vídeos
+Envie os seis arquivos MP4 da pasta videos em Conteúdo > Arquivos. Em Configurações do
+tema > Vídeos dos produtos selecione cada arquivo no campo de mesmo nome. Depois ative
+a opção de vídeos em Identidade Nuve. Sem isso, o bloco de vídeos fica oculto.
+
+6. Antes de publicar
+A faixa de campanha reproduz a promoção do backup, inclusive o contador. O texto da faixa
+não cria descontos. Revise ou desative a campanha em Identidade Nuve antes de publicar.
+Revise as ofertas, depoimentos estáticos, números de avaliações, garantias, promessas
+de entrega, informações de saúde, direitos de uso e meios de pagamento exibidos.
+O kit do nebulizador em destaque foi reconstruído em Liquid. Consulte KITS.txt.
+ParcelPanel e promoções dos demais produtos precisam de configuração separada. O rastreamento leva ao contato até ser configurado no tema.
+Revise analytics, cookies, pixels, e-mail, checkout, impostos e frete no painel.
+Faça um pedido de teste e confira celular, desktop, carrinho, desconto, frete e checkout.
+
+7. Alcance dos testes
+Reconstrução em Liquid da vitrine pública, sem os arquivos originais do Shrine PRO ou
+configurações privadas. Não substitui uma licença de aplicativo ou de tema.
+O Shopify Theme Check local passou sem erros nem avisos. Foram simuladas 29 páginas em
+duas larguras, incluindo 21 produtos. Galeria, seleção de variante e abertura do carrinho
+foram testadas localmente com dados simulados. Use npm start para testar a prévia local.
+Não houve upload nem validação de importação, pagamentos ou checkout em uma loja real.
+
+Referências
+https://help.shopify.com/pt-BR/manual/online-store/themes/adding-themes
+https://help.shopify.com/pt-BR/manual/products/import-export/using-csv

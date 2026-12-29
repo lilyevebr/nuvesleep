@@ -1,0 +1,211 @@
+<section class="shopify-section section" id="shopify-section-template--24039713505334__custom_liquid_tX8C6L"><style>.section-template--24039713505334__custom_liquid_tX8C6L-padding {
+    padding-top: calc(0px * 0.75);
+    padding-bottom: calc(0px  * 0.75);
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-template--24039713505334__custom_liquid_tX8C6L-padding {
+      padding-top: 0px;
+      padding-bottom: 0px;
+    }
+  }</style><div class="color-background-1 gradient content-for-grouping always-display">
+<div class="section-template--24039713505334__custom_liquid_tX8C6L-padding">
+<div class="nrr-stats">
+<h2 class="nrr-stats__title">Trusted By Thousands<br/>Of Restful Sleepers</h2>
+<p class="nrr-stats__subtitle">Real couples are getting their nights back, sleeping in the same bed again, and finally quieting the snoring that kept them both awake with NUVE™ Hush.</p><div class="nrr-stats__grid">
+<div class="nrr-stats__card">
+<div class="nrr-stats__ring" data-percent="92">
+<svg class="nrr-stats__ring-svg" viewBox="0 0 120 120">
+<circle class="nrr-stats__ring-track" cx="60" cy="60" r="52"></circle>
+<circle class="nrr-stats__ring-fill" cx="60" cy="60" r="52"></circle>
+</svg>
+<span class="nrr-stats__ring-value" data-ring-value="">0%</span>
+</div>
+<p class="nrr-stats__caption">Say their partner noticed the snoring stopped within the first week</p>
+</div>
+<div class="nrr-stats__card">
+<div class="nrr-stats__ring" data-percent="96">
+<svg class="nrr-stats__ring-svg" viewBox="0 0 120 120">
+<circle class="nrr-stats__ring-track" cx="60" cy="60" r="52"></circle>
+<circle class="nrr-stats__ring-fill" cx="60" cy="60" r="52"></circle>
+</svg>
+<span class="nrr-stats__ring-value" data-ring-value="">0%</span>
+</div>
+<p class="nrr-stats__caption">Feel more rested since they started wearing NUVE™ Hush</p>
+</div>
+<div class="nrr-stats__card">
+<div class="nrr-stats__ring" data-percent="94">
+<svg class="nrr-stats__ring-svg" viewBox="0 0 120 120">
+<circle class="nrr-stats__ring-track" cx="60" cy="60" r="52"></circle>
+<circle class="nrr-stats__ring-fill" cx="60" cy="60" r="52"></circle>
+</svg>
+<span class="nrr-stats__ring-value" data-ring-value="">0%</span>
+</div>
+<p class="nrr-stats__caption">Of NUVE™ customers have left 5 star reviews</p>
+</div>
+</div>
+</div>
+<script>
+  (function(){
+    var container = document.currentScript.previousElementSibling;
+    if (!container || !container.classList.contains('nrr-stats')) {
+      container = document.currentScript.closest('.nrr-stats') || document;
+    }
+    var rings = container.querySelectorAll('.nrr-stats__ring');
+
+    var CIRCUMFERENCE = 2 * Math.PI * 52;
+
+    function animateRing(ring){
+      if (ring.dataset.animated === 'true') return;
+      ring.dataset.animated = 'true';
+
+      var target = parseFloat(ring.dataset.percent) || 0;
+      var fillEl = ring.querySelector('.nrr-stats__ring-fill');
+      var valueEl = ring.querySelector('[data-ring-value]');
+
+      fillEl.style.strokeDasharray = CIRCUMFERENCE;
+      fillEl.style.strokeDashoffset = CIRCUMFERENCE;
+
+      var duration = 1400;
+      var startTime = null;
+
+      function step(timestamp){
+        if (!startTime) startTime = timestamp;
+        var progress = Math.min((timestamp - startTime) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        var current = target * eased;
+
+        var offset = CIRCUMFERENCE * (1 - current / 100);
+        fillEl.style.strokeDashoffset = offset;
+        valueEl.textContent = Math.round(current) + '%';
+
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        }
+      }
+      requestAnimationFrame(step);
+    }
+
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (entry.isIntersecting) {
+            animateRing(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.4 });
+
+      rings.forEach(function(ring){ observer.observe(ring); });
+    } else {
+      rings.forEach(animateRing);
+    }
+  })();
+</script>
+<style>
+  .nrr-stats{
+    --ns-bg: #ECF2FB;
+    --ns-ink: #111111;
+    --ns-body: #3A4860;
+    --ns-card: #FFFFFF;
+    --ns-ring: #6E8CC4;
+    --ns-track: #E1E9F7;
+    --ns-cta-bg: #111111;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+
+    background: var(--ns-bg);
+    padding: 32px 20px;
+    text-align: center;
+
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    box-sizing: border-box;
+  }
+  .nrr-stats__title{
+    margin: 0 0 14px;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--ns-ink);
+  }
+  .nrr-stats__subtitle{
+    margin: 0 auto 28px;
+    max-width: 420px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ns-body);
+  }
+
+  .nrr-stats__grid{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0 0 24px;
+  }
+  .nrr-stats__card{
+    background: var(--ns-card);
+    border-radius: 20px;
+    padding: 32px 20px 28px;
+  }
+
+  .nrr-stats__ring{
+    position: relative;
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 20px;
+  }
+  .nrr-stats__ring-svg{
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+  }
+  .nrr-stats__ring-track{
+    fill: none;
+    stroke: var(--ns-track);
+    stroke-width: 10;
+  }
+  .nrr-stats__ring-fill{
+    fill: none;
+    stroke: var(--ns-ring);
+    stroke-width: 10;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.1s linear;
+  }
+  .nrr-stats__ring-value{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--ns-ring);
+  }
+
+  .nrr-stats__caption{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ns-body);
+    line-height: 1.4;
+  }
+
+  .nrr-stats__cta{
+    display: inline-block;
+    background: var(--ns-cta-bg);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 14px 40px;
+    border-radius: 999px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .nrr-stats__ring-fill{ transition: none; }
+  }
+</style>
+</div>
+</div>
+</section>

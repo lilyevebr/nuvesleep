@@ -1,0 +1,9 @@
+<div class="nv-wrap nv-list"><h1>Collections</h1>{% paginate collections by 20 %}<div class="nv-grid">
+{% for item in collections %}{% render 'card', item: item %}{% else %}<p>No results</p>{% endfor %}</div>
+{% if paginate.pages > 1 %}{{ paginate | default_pagination }}{% endif %}{% endpaginate %}</div>
+{% schema %}
+{
+  "name": "List-collections",
+  "settings": []
+}
+{% endschema %}

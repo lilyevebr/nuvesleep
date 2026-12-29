@@ -1,0 +1,19 @@
+{
+  "name": "nuvesleep",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node preview/server.cjs",
+    "check": "shopify theme check --path .",
+    "package": "git archive --format=zip --output=downloads/Nuve-tema.zip HEAD assets config layout locales sections snippets templates"
+  },
+  "dependencies": {
+    "liquidjs": "^10.31.1"
+  },
+  "devDependencies": {
+    "@shopify/cli": "^5.2.9"
+  }
+}

@@ -1,0 +1,53 @@
+{% assign unit = product.selected_or_first_available_variant | default: product.variants.first %}
+{% assign pouch = offer_catalog['justlang-storage-case-for-mesh-nebulizer-medical-handheld-humidifier-silent-inhaler-inhalator-atomizer-adult-child'] %}
+{% assign spare = offer_catalog['nebuliser-tubing-and-mask'] %}
+{% assign gift = pouch.selected_or_first_available_variant %}
+{% assign refill = spare.selected_or_first_available_variant %}
+{% assign with_case = false %}
+{% if settings.nuve_offer and gift.available and unit.available %}{% assign with_case = true %}{% endif %}
+{% assign base_price = unit.compare_at_price | default: unit.price | at_least: unit.price %}
+{% assign regular = base_price | plus: gift.price %}
+{% assign saving = regular | minus: unit.price %}
+{% if regular > 0 %}{% assign rate = saving | times: 100.0 | divided_by: regular | round %}{% endif %}
+<div id="nuve-offer" class="nk" data-purchase>
+{% form 'product', product, class: 'nv-buy' %}
+<input type="hidden" name="id" value="{{ unit.id }}">
+<input type="hidden" name="quantity" value="1">
+<div class="nk-label">BUY MORE - SAVE MORE</div>
+<div class="nk-box">
+<label class="nk-choice">
+<input type="radio" name="nuve-choice" value="standard" {% unless with_case %}checked{% endunless %}>
+<span><b>Nuve Nebuliser</b><small>Standard price</small></span>
+<span class="nk-price"><b>{{ unit.price | money }}</b>{% if base_price > unit.price %}<s>{{ base_price | money }}</s>{% endif %}</span>
+</label>
+{% if refill.available %}
+<div class="nk-extra">
+<label><input type="checkbox" aria-label="Replacement set" value="{{ refill.id }}" data-spare><span class="nk-check"></span></label>
+<a href="{{ spare.url }}" aria-label="{{ spare.title | escape }}">{{ spare.images[1] | default: spare.featured_image | image_url: width: 110 | image_tag }}</a>
+<label data-spare-text>+ Replacement set (masks, mouthpiece, straps){% if refill.compare_at_price > refill.price %} - {{ refill.compare_at_price | minus: refill.price | times: 100.0 | divided_by: refill.compare_at_price | round }}% OFF{% endif %}</label>
+<span class="nk-price">{{ refill.price | money }}{% if refill.compare_at_price > refill.price %}<s>{{ refill.compare_at_price | money }}</s>{% endif %}</span>
+</div>{% endif %}
+</div>
+{% if with_case %}
+<div class="nk-box">
+<span class="nk-tag">BEST VALUE</span>
+<label class="nk-choice">
+<input type="radio" name="nuve-choice" value="kit" data-gift="{{ gift.id }}" checked>
+<span><b>Nuve Nebuliser + Free Case</b><small class="nk-save">SAVE {{ saving | money }} ({{ rate }}% OFF)</small></span>
+<span class="nk-price"><b>{{ unit.price | money }}</b><s>{{ regular | money }}</s></span>
+</label>
+<div class="nk-gift"><a href="{{ pouch.url }}" aria-label="{{ pouch.title | escape }}">{{ pouch.featured_image | image_url: width: 110 | image_tag }}</a><strong>+ FREE Nebuliser Case</strong><s>{{ gift.price | money }}</s></div>
+</div>
+{% endif %}
+<button type="submit" name="add" class="nk-add" {% unless unit.available %}disabled{% endunless %}>{% if unit.available %}ADD TO CART{% else %}SOLD OUT{% endif %}</button>
+<div role="alert" data-error></div>
+{% if unit.available %}
+{% if request.host != blank %}<div class="nk-accelerated">{{ form | payment_button }}</div>{% endif %}
+<div class="nk-quick">
+<button type="submit" name="nuve-fast" class="nk-now">Buy it now</button>
+<button type="submit" name="nuve-fast" class="nk-more">More payment options</button>
+</div>
+{% endif %}
+{% endform %}
+</div>
+{% if unit.available %}<div class="nk-sticky" hidden>{{ product.featured_image | image_url: width: 90 | image_tag }}<span>{{ product.title | escape }}<br>{{ unit.price | money }}</span><button type="button" class="nk-add" data-sticky>Add to cart</button></div>{% endif %}

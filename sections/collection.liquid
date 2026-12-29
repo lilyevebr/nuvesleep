@@ -1,0 +1,9 @@
+<div class="nv-wrap nv-list"><h1>{{ collection.title | escape }}</h1>{{ collection.description }}<form><select name="sort_by" aria-label="Sort by">{% assign active = collection.sort_by | default: collection.default_sort_by %}{% for sort in collection.sort_options %}<option value="{{ sort.value }}" {% if sort.value == active %}selected{% endif %}>{{ sort.name | escape }}</option>{% endfor %}</select><button class="nv-btn">Sort</button></form>{% paginate collection.products by 20 %}<div class="nv-grid">
+{% for item in collection.products %}{% render 'card', item: item %}{% else %}<p>No results</p>{% endfor %}</div>
+{% if paginate.pages > 1 %}{{ paginate | default_pagination }}{% endif %}{% endpaginate %}</div>
+{% schema %}
+{
+  "name": "Collection",
+  "settings": []
+}
+{% endschema %}

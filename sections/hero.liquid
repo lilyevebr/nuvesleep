@@ -1,0 +1,409 @@
+{% assign nuve_product = settings.featured | default: all_products['mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier'] %}
+{% assign nuve_link = nuve_product.url | default: routes.all_products_collection_url %}
+<section class="shopify-section section" id="shopify-section-template--24039712817206__custom_liquid_NkkwEa"><style>.section-template--24039712817206__custom_liquid_NkkwEa-padding {
+    padding-top: calc(0px * 0.75);
+    padding-bottom: calc(0px  * 0.75);
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-template--24039712817206__custom_liquid_NkkwEa-padding {
+      padding-top: 0px;
+      padding-bottom: 0px;
+    }
+  }</style><div class="color-background-1 gradient content-for-grouping always-display">
+<div class="section-template--24039712817206__custom_liquid_NkkwEa-padding">
+
+<section aria-label="NUVE portable nebulizer" class="nuve-nh">
+<div class="nuve-nh__inner">
+<div class="nuve-nh__heading">
+<p class="nuve-nh__reviews">
+<span aria-hidden="true" class="nuve-nh__stars">★★★★★</span>
+<span><strong>7,539</strong> customer reviews</span>
+</p>
+<p class="nuve-nh__eyebrow">NUVE NEBULIZER</p>
+<h1 class="nuve-nh__title">{{ section.settings.heading | escape }}<br>{{ section.settings.line | escape }}</h1>
+</div>
+<div class="nuve-nh__media">
+{% if section.settings.photo != blank %}{{ section.settings.photo | image_url: width: 1600 | image_tag: loading: 'eager' }}{% else %}<img alt="NUVE Nebulizer with adult and child masks, mouthpiece, USB-C cable and user manual" decoding="async" fetchpriority="high" height="2048" loading="eager" src="{{ 'nuve-543af2d3f247.webp' | asset_url }}" width="2048"/>{% endif %}
+</div>
+<div class="nuve-nh__content">
+<p class="nuve-nh__intro">{{ section.settings.intro | escape }}</p>
+<ul class="nuve-nh__benefits" role="list">
+<li>
+<span aria-hidden="true" class="nuve-nh__check">✓</span>
+<span><strong>Quiet operation</strong> for a calmer routine</span>
+</li>
+<li>
+<span aria-hidden="true" class="nuve-nh__check">✓</span>
+<span><strong>Cordless convenience</strong> with USB-C charging</span>
+</li>
+<li>
+<span aria-hidden="true" class="nuve-nh__check">✓</span>
+<span><strong>Compact enough</strong> to slip into your bag</span>
+</li>
+</ul>
+<div class="nuve-nh__actions">
+<a class="nuve-nh__button nuve-nh__button--primary" href="{{ nuve_link }}">
+          {{ section.settings.cta | escape }}
+          <span aria-hidden="true">→</span>
+</a>
+<a class="nuve-nh__button nuve-nh__button--secondary" href="{{ nuve_link }}">
+          {{ section.settings.more | escape }}
+        </a>
+</div>
+<p class="nuve-nh__meta">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="18">
+<path d="M12 3 20 7v5c0 5-8 9-8 9s-8-4-8-9V7z"></path>
+<path d="m8 12 3 3 5-6"></path>
+</svg>
+<span>Adult &amp; child masks included · USB-C rechargeable</span>
+</p>
+</div>
+</div>
+</section>
+<style>
+  .nuve-nh,
+  .nuve-nh * {
+    box-sizing: border-box;
+  }
+
+  .nuve-nh {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 64px 24px;
+    background: #FFFFFF;
+    color: #3A4860;
+    font-family: "Poppins", -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16.8px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0.2px;
+    text-align: left;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .nuve-nh .nuve-nh__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-areas:
+      "heading media"
+      "content media";
+    column-gap: 48px;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .nuve-nh .nuve-nh__heading {
+    grid-area: heading;
+    align-self: end;
+    min-width: 0;
+  }
+
+  .nuve-nh .nuve-nh__content {
+    grid-area: content;
+    align-self: start;
+    min-width: 0;
+    padding-top: 20px;
+  }
+
+  .nuve-nh p,
+  .nuve-nh h1,
+  .nuve-nh ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  .nuve-nh strong {
+    font-weight: 700;
+  }
+
+  .nuve-nh .nuve-nh__reviews {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px 12px;
+    margin-bottom: 20px;
+    font-size: 13px;
+  }
+
+  .nuve-nh .nuve-nh__stars {
+    color: #F5A623;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: 2px;
+  }
+
+  .nuve-nh .nuve-nh__eyebrow {
+    margin-bottom: 12px;
+    color: #4E6A9A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+  }
+
+  .nuve-nh .nuve-nh__title {
+    color: #111111;
+    font-family: inherit;
+    font-size: clamp(32px, 3.3vw, 46px);
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-transform: none;
+    overflow-wrap: break-word;
+  }
+
+  .nuve-nh .nuve-nh__intro {
+    max-width: 560px;
+    font-size: inherit;
+  }
+
+  .nuve-nh .nuve-nh__benefits {
+    display: grid;
+    gap: 16px;
+    margin-top: 24px;
+    list-style: none;
+    text-align: left;
+  }
+
+  .nuve-nh .nuve-nh__benefits li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nuve-nh .nuve-nh__check {
+    display: inline-flex;
+    flex: 0 0 24px;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
+    border-radius: 999px;
+    background: #6E8CC4;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .nuve-nh .nuve-nh__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .nuve-nh .nuve-nh__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 100%;
+    min-height: 54px;
+    padding: 15px 22px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.2px;
+    text-align: center;
+    text-decoration: none;
+    transition:
+      background-color 160ms ease,
+      box-shadow 160ms ease;
+  }
+
+  .nuve-nh .nuve-nh__button--primary {
+    background: #4E6A9A;
+    color: #FFFFFF;
+  }
+
+  .nuve-nh .nuve-nh__button--secondary {
+    background: #ECF2FB;
+    border-color: #E7ECF5;
+    color: #3A4860;
+  }
+
+  .nuve-nh .nuve-nh__button:focus-visible {
+    outline: 3px solid #4E6A9A;
+    outline-offset: 4px;
+  }
+
+  .nuve-nh .nuve-nh__meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 11px;
+  }
+
+  .nuve-nh .nuve-nh__meta svg {
+    flex: 0 0 18px;
+    color: #4E6A9A;
+  }
+
+  .nuve-nh .nuve-nh__media {
+    grid-area: media;
+    align-self: center;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #E7ECF5;
+    border-radius: 24px;
+    background: #ECF2FB;
+  }
+
+  .nuve-nh .nuve-nh__media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+  }
+
+  @media (hover: hover) {
+    .nuve-nh .nuve-nh__button--primary:hover {
+      background: #3A4860;
+      box-shadow: 0 5px 16px rgba(78, 106, 154, 0.16);
+    }
+
+    .nuve-nh .nuve-nh__button--secondary:hover {
+      background: #DDE8F9;
+    }
+  }
+
+  @media (max-width: 899px) {
+    .nuve-nh {
+      padding: 36px 20px 40px;
+      font-size: 15.75px;
+      text-align: center;
+    }
+
+    .nuve-nh .nuve-nh__inner {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas:
+        "heading"
+        "media"
+        "content";
+      row-gap: 24px;
+      max-width: 620px;
+    }
+
+    .nuve-nh .nuve-nh__heading,
+    .nuve-nh .nuve-nh__content {
+      align-self: auto;
+    }
+
+    .nuve-nh .nuve-nh__content {
+      padding-top: 0;
+    }
+
+    .nuve-nh .nuve-nh__reviews {
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 12px;
+    }
+
+    .nuve-nh .nuve-nh__title {
+      font-size: clamp(28px, 6vw, 38px);
+    }
+
+    .nuve-nh .nuve-nh__media {
+      max-width: 360px;
+      margin: 0 auto;
+      border-radius: 20px;
+    }
+
+    .nuve-nh .nuve-nh__intro {
+      margin: 0 auto;
+    }
+
+    .nuve-nh .nuve-nh__benefits {
+      width: fit-content;
+      max-width: 100%;
+      margin: 20px auto 0;
+      font-size: 14px;
+    }
+
+    .nuve-nh .nuve-nh__actions {
+      flex-direction: column;
+      gap: 12px;
+      max-width: 420px;
+      margin: 24px auto 0;
+    }
+
+    .nuve-nh .nuve-nh__button {
+      width: 100%;
+      min-height: 52px;
+      padding: 14px 18px;
+    }
+
+    .nuve-nh .nuve-nh__meta {
+      justify-content: center;
+      align-items: flex-start;
+      font-size: 11px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .nuve-nh .nuve-nh__button {
+      transition: none;
+    }
+  }
+</style>
+</div>
+</div>
+</section>
+{% schema %}
+{
+  "name": "Destaque",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título",
+      "default": "Your nebulizer routine."
+    },
+    {
+      "type": "text",
+      "id": "line",
+      "label": "Segunda linha",
+      "default": "Quieter. Simpler. Anywhere."
+    },
+    {
+      "type": "textarea",
+      "id": "intro",
+      "label": "Descrição",
+      "default": "Leave the bulky machine behind. Meet the compact, rechargeable mesh nebulizer made for everyday use, at home or on the go."
+    },
+    {
+      "type": "image_picker",
+      "id": "photo",
+      "label": "Imagem"
+    },
+    {
+      "type": "text",
+      "id": "cta",
+      "label": "Botão principal",
+      "default": "Shop NUVE Nebulizer"
+    },
+    {
+      "type": "text",
+      "id": "more",
+      "label": "Botão secundário",
+      "default": "Explore the Details"
+    }
+  ]
+}
+{% endschema %}

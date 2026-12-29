@@ -1,0 +1,5458 @@
+{
+  "products": [
+    {
+      "id": 10075134820406,
+      "title": "Nuve Memory Foam Slippers – Arch Support, Open Toe",
+      "handle": "nuve-memory-foam-slippers-sauce",
+      "body_html": "<p>Open-toe house slippers with two fluffy straps and a contoured memory foam footbed: raised arch, cupped heel. Firm wavy rubber sole for indoors and a short trip outside. Black, Mocha, Plum. US sizes in pairs, from 5-6 through 11-12.</p><ul>\n<li>\n<strong>Contoured foam</strong>, not a flat pad</li>\n<li>\n<strong>Arch support + heel cup</strong> under the fluff</li>\n<li>\n<strong>Wavy rubber sole</strong>: wear inside or step outside</li>\n<li>\n<strong>Open toe</strong>: slides right on</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Slippers",
+      "tags": [
+        "ebauche-sourcing",
+        "sauce",
+        "slippers"
+      ],
+      "variants": [
+        {
+          "id": 49820595224630,
+          "title": "Black / 5-6",
+          "option1": "Black",
+          "option2": "5-6",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-BLACK-5-6",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724948022
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49820595257398,
+          "title": "Black / 7-8",
+          "option1": "Black",
+          "option2": "7-8",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-BLACK-7-8",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724948022
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49820595290166,
+          "title": "Black / 9-10",
+          "option1": "Black",
+          "option2": "9-10",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-BLACK-9-10",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724948022
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49820595322934,
+          "title": "Black / 11-12",
+          "option1": "Black",
+          "option2": "11-12",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-BLACK-11-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724948022
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49820595355702,
+          "title": "Mocha / 5-6",
+          "option1": "Mocha",
+          "option2": "5-6",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-MOCHA-5-6",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724980790
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49820595388470,
+          "title": "Mocha / 7-8",
+          "option1": "Mocha",
+          "option2": "7-8",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-MOCHA-7-8",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724980790
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49820595421238,
+          "title": "Mocha / 9-10",
+          "option1": "Mocha",
+          "option2": "9-10",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-MOCHA-9-10",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724980790
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49820595454006,
+          "title": "Mocha / 11-12",
+          "option1": "Mocha",
+          "option2": "11-12",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-MOCHA-11-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870724980790
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 8
+        },
+        {
+          "id": 49820595486774,
+          "title": "Plum / 5-6",
+          "option1": "Plum",
+          "option2": "5-6",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-PLUM-5-6",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870725013558
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 9
+        },
+        {
+          "id": 49820595519542,
+          "title": "Plum / 7-8",
+          "option1": "Plum",
+          "option2": "7-8",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-PLUM-7-8",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870725013558
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 10
+        },
+        {
+          "id": 49820595552310,
+          "title": "Plum / 9-10",
+          "option1": "Plum",
+          "option2": "9-10",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-PLUM-9-10",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870725013558
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 11
+        },
+        {
+          "id": 49820595585078,
+          "title": "Plum / 11-12",
+          "option1": "Plum",
+          "option2": "11-12",
+          "option3": null,
+          "sku": "NUVE-MFSLIP-PLUM-11-12",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43870725013558
+          },
+          "available": true,
+          "price": "39.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 12
+        }
+      ],
+      "images": [
+        {
+          "id": 43865828818998,
+          "position": 1,
+          "src": "/fotos/43865828818998.webp",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 43865829113910,
+          "position": 2,
+          "src": "/fotos/43865829113910.webp",
+          "width": 1268,
+          "height": 1240
+        },
+        {
+          "id": 43865829408822,
+          "position": 3,
+          "src": "/fotos/43865829408822.webp",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 43865829638198,
+          "position": 4,
+          "src": "/fotos/43865829638198.webp",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 43865829736502,
+          "position": 5,
+          "src": "/fotos/43865829736502.webp",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 43865830260790,
+          "position": 6,
+          "src": "/fotos/43865830260790.webp",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 43865830359094,
+          "position": 7,
+          "src": "/fotos/43865830359094.webp",
+          "width": 1244,
+          "height": 1265
+        },
+        {
+          "id": 43865830555702,
+          "position": 8,
+          "src": "/fotos/43865830555702.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43865830588470,
+          "position": 9,
+          "src": "/fotos/43865830588470.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43865830850614,
+          "position": 10,
+          "src": "/fotos/43865830850614.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43870724948022,
+          "position": 11,
+          "src": "/fotos/43870724948022.webp",
+          "width": 720,
+          "height": 720
+        },
+        {
+          "id": 43870724980790,
+          "position": 12,
+          "src": "/fotos/43870724980790.webp",
+          "width": 720,
+          "height": 720
+        },
+        {
+          "id": 43870725013558,
+          "position": 13,
+          "src": "/fotos/43870725013558.webp",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black",
+            "Mocha",
+            "Plum"
+          ]
+        },
+        {
+          "name": "Size (US)",
+          "position": 2,
+          "values": [
+            "5-6",
+            "7-8",
+            "9-10",
+            "11-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10068894384182,
+      "title": "Nuve Sculpt Bodysuit – Seamless Shaping Bodysuit",
+      "handle": "nuve-sculpt-bodysuit-sauce",
+      "body_html": "<p>A one-piece seamless bodysuit with mid-thigh legs that smooths your tummy, defines your waist and lifts your seat all day long. Built-in cups and adjustable straps replace your bra. Black, brown or nude, sizes S to 2XL.</p>",
+      "vendor": "Nuve",
+      "product_type": "Shaping Bodysuit",
+      "tags": [
+        "bodysuit",
+        "sauce",
+        "shapewear"
+      ],
+      "variants": [
+        {
+          "id": 49803602821174,
+          "title": "S / Black",
+          "option1": "S",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-S-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848643543094
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49803602853942,
+          "title": "S / Brown",
+          "option1": "S",
+          "option2": "Brown",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-S-BROWN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848646426678
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49803602886710,
+          "title": "S / Nude",
+          "option1": "S",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-S-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848651440182
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49803602919478,
+          "title": "M / Black",
+          "option1": "M",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-M-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848643543094
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49803602952246,
+          "title": "M / Brown",
+          "option1": "M",
+          "option2": "Brown",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-M-BROWN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848646426678
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49803602985014,
+          "title": "M / Nude",
+          "option1": "M",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-M-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848651440182
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49803603017782,
+          "title": "L / Black",
+          "option1": "L",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-L-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848643543094
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49803603050550,
+          "title": "L / Brown",
+          "option1": "L",
+          "option2": "Brown",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-L-BROWN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848646426678
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 8
+        },
+        {
+          "id": 49803603083318,
+          "title": "L / Nude",
+          "option1": "L",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-L-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848651440182
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 9
+        },
+        {
+          "id": 49803603116086,
+          "title": "XL / Black",
+          "option1": "XL",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-XL-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848643543094
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 10
+        },
+        {
+          "id": 49803603148854,
+          "title": "XL / Brown",
+          "option1": "XL",
+          "option2": "Brown",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-XL-BROWN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848646426678
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 11
+        },
+        {
+          "id": 49803603181622,
+          "title": "XL / Nude",
+          "option1": "XL",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-XL-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848651440182
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 12
+        },
+        {
+          "id": 49803603214390,
+          "title": "2XL / Black",
+          "option1": "2XL",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-2XL-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848643543094
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 13
+        },
+        {
+          "id": 49803603247158,
+          "title": "2XL / Brown",
+          "option1": "2XL",
+          "option2": "Brown",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-2XL-BROWN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848646426678
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 14
+        },
+        {
+          "id": 49803603279926,
+          "title": "2XL / Nude",
+          "option1": "2XL",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SCULPTBODY-2XL-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43848651440182
+          },
+          "available": true,
+          "price": "49.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 15
+        }
+      ],
+      "images": [
+        {
+          "id": 43848652914742,
+          "position": 1,
+          "src": "/fotos/43848652914742.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848644853814,
+          "position": 2,
+          "src": "/fotos/43848644853814.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848641445942,
+          "position": 3,
+          "src": "/fotos/43848641445942.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848649310262,
+          "position": 4,
+          "src": "/fotos/43848649310262.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848658878518,
+          "position": 5,
+          "src": "/fotos/43848658878518.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848663007286,
+          "position": 6,
+          "src": "/fotos/43848663007286.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848655306806,
+          "position": 7,
+          "src": "/fotos/43848655306806.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848666087478,
+          "position": 8,
+          "src": "/fotos/43848666087478.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848638595126,
+          "position": 9,
+          "src": "/fotos/43848638595126.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848660811830,
+          "position": 10,
+          "src": "/fotos/43848660811830.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848643543094,
+          "position": 11,
+          "src": "/fotos/43848643543094.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848646426678,
+          "position": 12,
+          "src": "/fotos/43848646426678.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848651440182,
+          "position": 13,
+          "src": "/fotos/43848651440182.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Black",
+            "Brown",
+            "Nude"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10068701020214,
+      "title": "Nuve Leopard Slipper Socks – Plush-Lined Non-Slip House Socks",
+      "handle": "nuve-leopard-slipper-socks-sauce",
+      "body_html": "<p>Closed slipper socks in leopard print with a soft plush lining, a fluffy fold-over cuff and a grip-dot sole. 8 US sizes (5 to 10.5). 4 colors.</p>",
+      "vendor": "Nuve",
+      "product_type": "Slipper Socks",
+      "tags": [
+        "sauce",
+        "slipper-socks"
+      ],
+      "variants": [
+        {
+          "id": 49802982326326,
+          "title": "US 5 / Light Leopard",
+          "option1": "US 5",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU35-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49802982359094,
+          "title": "US 5 / Grey Leopard",
+          "option1": "US 5",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU35-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49802982391862,
+          "title": "US 5 / Coffee Leopard",
+          "option1": "US 5",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU35-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49802982424630,
+          "title": "US 5 / Black",
+          "option1": "US 5",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU35-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49807344238646,
+          "title": "US 5.5-6 / Light Leopard",
+          "option1": "US 5.5-6",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU36-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49807344271414,
+          "title": "US 5.5-6 / Grey Leopard",
+          "option1": "US 5.5-6",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU36-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49807344304182,
+          "title": "US 5.5-6 / Coffee Leopard",
+          "option1": "US 5.5-6",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU36-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49807344336950,
+          "title": "US 5.5-6 / Black",
+          "option1": "US 5.5-6",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU36-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 8
+        },
+        {
+          "id": 49807344369718,
+          "title": "US 6.5 / Light Leopard",
+          "option1": "US 6.5",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU37-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 9
+        },
+        {
+          "id": 49807344402486,
+          "title": "US 6.5 / Grey Leopard",
+          "option1": "US 6.5",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU37-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 10
+        },
+        {
+          "id": 49807344435254,
+          "title": "US 6.5 / Coffee Leopard",
+          "option1": "US 6.5",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU37-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 11
+        },
+        {
+          "id": 49807344468022,
+          "title": "US 6.5 / Black",
+          "option1": "US 6.5",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU37-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 12
+        },
+        {
+          "id": 49807344500790,
+          "title": "US 7-7.5 / Light Leopard",
+          "option1": "US 7-7.5",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU38-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 13
+        },
+        {
+          "id": 49807344533558,
+          "title": "US 7-7.5 / Grey Leopard",
+          "option1": "US 7-7.5",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU38-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 14
+        },
+        {
+          "id": 49807344566326,
+          "title": "US 7-7.5 / Coffee Leopard",
+          "option1": "US 7-7.5",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU38-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 15
+        },
+        {
+          "id": 49807344599094,
+          "title": "US 7-7.5 / Black",
+          "option1": "US 7-7.5",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU38-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 16
+        },
+        {
+          "id": 49802982457398,
+          "title": "US 8 / Light Leopard",
+          "option1": "US 8",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU39-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 17
+        },
+        {
+          "id": 49802982490166,
+          "title": "US 8 / Grey Leopard",
+          "option1": "US 8",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU39-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 18
+        },
+        {
+          "id": 49802982522934,
+          "title": "US 8 / Coffee Leopard",
+          "option1": "US 8",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU39-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 19
+        },
+        {
+          "id": 49802982555702,
+          "title": "US 8 / Black",
+          "option1": "US 8",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU39-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 20
+        },
+        {
+          "id": 49807344631862,
+          "title": "US 8.5-9 / Light Leopard",
+          "option1": "US 8.5-9",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU40-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 21
+        },
+        {
+          "id": 49807344664630,
+          "title": "US 8.5-9 / Grey Leopard",
+          "option1": "US 8.5-9",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU40-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 22
+        },
+        {
+          "id": 49807344697398,
+          "title": "US 8.5-9 / Coffee Leopard",
+          "option1": "US 8.5-9",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU40-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 23
+        },
+        {
+          "id": 49807344730166,
+          "title": "US 8.5-9 / Black",
+          "option1": "US 8.5-9",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU40-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 24
+        },
+        {
+          "id": 49807344762934,
+          "title": "US 9.5 / Light Leopard",
+          "option1": "US 9.5",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU41-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 25
+        },
+        {
+          "id": 49807344795702,
+          "title": "US 9.5 / Grey Leopard",
+          "option1": "US 9.5",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU41-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 26
+        },
+        {
+          "id": 49807344828470,
+          "title": "US 9.5 / Coffee Leopard",
+          "option1": "US 9.5",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU41-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 27
+        },
+        {
+          "id": 49807344861238,
+          "title": "US 9.5 / Black",
+          "option1": "US 9.5",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU41-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 28
+        },
+        {
+          "id": 49807344894006,
+          "title": "US 10-10.5 / Light Leopard",
+          "option1": "US 10-10.5",
+          "option2": "Light Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU42-LIGHT-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847132217398
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 29
+        },
+        {
+          "id": 49807344926774,
+          "title": "US 10-10.5 / Grey Leopard",
+          "option1": "US 10-10.5",
+          "option2": "Grey Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU42-GREY-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847112818742
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 30
+        },
+        {
+          "id": 49807344959542,
+          "title": "US 10-10.5 / Coffee Leopard",
+          "option1": "US 10-10.5",
+          "option2": "Coffee Leopard",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU42-COFFEE-LEOPARD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847104004150
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 31
+        },
+        {
+          "id": 49807344992310,
+          "title": "US 10-10.5 / Black",
+          "option1": "US 10-10.5",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-LEOSLIP-EU42-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43847097745462
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 32
+        }
+      ],
+      "images": [
+        {
+          "id": 43849138012214,
+          "position": 1,
+          "src": "/fotos/43849138012214.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848552972342,
+          "position": 2,
+          "src": "/fotos/43848552972342.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847145422902,
+          "position": 3,
+          "src": "/fotos/43847145422902.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848552906806,
+          "position": 4,
+          "src": "/fotos/43848552906806.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847127334966,
+          "position": 5,
+          "src": "/fotos/43847127334966.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847117668406,
+          "position": 6,
+          "src": "/fotos/43847117668406.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848552808502,
+          "position": 7,
+          "src": "/fotos/43848552808502.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848552939574,
+          "position": 8,
+          "src": "/fotos/43848552939574.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847132217398,
+          "position": 9,
+          "src": "/fotos/43847132217398.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847112818742,
+          "position": 10,
+          "src": "/fotos/43847112818742.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847104004150,
+          "position": 11,
+          "src": "/fotos/43847104004150.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43847097745462,
+          "position": 12,
+          "src": "/fotos/43847097745462.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43848552874038,
+          "position": 13,
+          "src": "/fotos/43848552874038.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "US 5",
+            "US 5.5-6",
+            "US 6.5",
+            "US 7-7.5",
+            "US 8",
+            "US 8.5-9",
+            "US 9.5",
+            "US 10-10.5"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Light Leopard",
+            "Grey Leopard",
+            "Coffee Leopard",
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10041543000118,
+      "title": "Nuve Smooth Hips Briefs – High-Rise Cotton Briefs",
+      "handle": "nuve-smooth-hips-briefs-sauce",
+      "body_html": "<p>High-rise cotton briefs (92% cotton) with a crossed front panel that smooths the tummy, a wide leg that doesn't dig in and a waistband that stays in place. Sizes XS to 2XL.</p>",
+      "vendor": "Nuve",
+      "product_type": "Underwear",
+      "tags": [
+        "briefs",
+        "sauce"
+      ],
+      "variants": [
+        {
+          "id": 49772977684534,
+          "title": "XS / Nude",
+          "option1": "XS",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XS-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774029430838
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49772977717302,
+          "title": "XS / Black",
+          "option1": "XS",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XS-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774023925814
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49772977750070,
+          "title": "XS / Avocado Green",
+          "option1": "XS",
+          "option2": "Avocado Green",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XS-AVOCADOGREEN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812937203766
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49772977782838,
+          "title": "XS / Silver Grey",
+          "option1": "XS",
+          "option2": "Silver Grey",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XS-SILVERGREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812944478262
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49772977815606,
+          "title": "XS / Pink",
+          "option1": "XS",
+          "option2": "Pink",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XS-PINK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812940742710
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49709953548342,
+          "title": "S / Nude",
+          "option1": "S",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-S-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774029430838
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49747986841654,
+          "title": "S / Black",
+          "option1": "S",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-S-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774023925814
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49747986874422,
+          "title": "S / Avocado Green",
+          "option1": "S",
+          "option2": "Avocado Green",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-S-AVOCADOGREEN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812937203766
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 8
+        },
+        {
+          "id": 49747986939958,
+          "title": "S / Silver Grey",
+          "option1": "S",
+          "option2": "Silver Grey",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-S-SILVERGREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812944478262
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 9
+        },
+        {
+          "id": 49747986907190,
+          "title": "S / Pink",
+          "option1": "S",
+          "option2": "Pink",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-S-PINK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812940742710
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 10
+        },
+        {
+          "id": 49709953581110,
+          "title": "M / Nude",
+          "option1": "M",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-M-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774029430838
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 11
+        },
+        {
+          "id": 49747986972726,
+          "title": "M / Black",
+          "option1": "M",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-M-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774023925814
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 12
+        },
+        {
+          "id": 49747987005494,
+          "title": "M / Avocado Green",
+          "option1": "M",
+          "option2": "Avocado Green",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-M-AVOCADOGREEN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812937203766
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 13
+        },
+        {
+          "id": 49747987071030,
+          "title": "M / Silver Grey",
+          "option1": "M",
+          "option2": "Silver Grey",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-M-SILVERGREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812944478262
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 14
+        },
+        {
+          "id": 49747987038262,
+          "title": "M / Pink",
+          "option1": "M",
+          "option2": "Pink",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-M-PINK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812940742710
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 15
+        },
+        {
+          "id": 49709953613878,
+          "title": "L / Nude",
+          "option1": "L",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-L-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774029430838
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 16
+        },
+        {
+          "id": 49747987103798,
+          "title": "L / Black",
+          "option1": "L",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-L-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774023925814
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 17
+        },
+        {
+          "id": 49747987136566,
+          "title": "L / Avocado Green",
+          "option1": "L",
+          "option2": "Avocado Green",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-L-AVOCADOGREEN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812937203766
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 18
+        },
+        {
+          "id": 49747987202102,
+          "title": "L / Silver Grey",
+          "option1": "L",
+          "option2": "Silver Grey",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-L-SILVERGREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812944478262
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 19
+        },
+        {
+          "id": 49747987169334,
+          "title": "L / Pink",
+          "option1": "L",
+          "option2": "Pink",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-L-PINK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812940742710
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 20
+        },
+        {
+          "id": 49709953646646,
+          "title": "XL / Nude",
+          "option1": "XL",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XL-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774029430838
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 21
+        },
+        {
+          "id": 49747987234870,
+          "title": "XL / Black",
+          "option1": "XL",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XL-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774023925814
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 22
+        },
+        {
+          "id": 49747987267638,
+          "title": "XL / Avocado Green",
+          "option1": "XL",
+          "option2": "Avocado Green",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XL-AVOCADOGREEN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812937203766
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 23
+        },
+        {
+          "id": 49747987333174,
+          "title": "XL / Silver Grey",
+          "option1": "XL",
+          "option2": "Silver Grey",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XL-SILVERGREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812944478262
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 24
+        },
+        {
+          "id": 49747987300406,
+          "title": "XL / Pink",
+          "option1": "XL",
+          "option2": "Pink",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-XL-PINK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812940742710
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 25
+        },
+        {
+          "id": 49765899272246,
+          "title": "2XL / Nude",
+          "option1": "2XL",
+          "option2": "Nude",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-2XL-NUDE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774029430838
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 26
+        },
+        {
+          "id": 49765899305014,
+          "title": "2XL / Black",
+          "option1": "2XL",
+          "option2": "Black",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-2XL-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43774023925814
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 27
+        },
+        {
+          "id": 49765899337782,
+          "title": "2XL / Avocado Green",
+          "option1": "2XL",
+          "option2": "Avocado Green",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-2XL-AVOCADOGREEN",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812937203766
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 28
+        },
+        {
+          "id": 49765899403318,
+          "title": "2XL / Silver Grey",
+          "option1": "2XL",
+          "option2": "Silver Grey",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-2XL-SILVERGREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812944478262
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 29
+        },
+        {
+          "id": 49765899370550,
+          "title": "2XL / Pink",
+          "option1": "2XL",
+          "option2": "Pink",
+          "option3": null,
+          "sku": "NUVE-SHBRIEFS-2XL-PINK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43812940742710
+          },
+          "available": true,
+          "price": "22.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 30
+        }
+      ],
+      "images": [
+        {
+          "id": 43814168330294,
+          "position": 1,
+          "src": "/fotos/43814168330294.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814138478646,
+          "position": 2,
+          "src": "/fotos/43814138478646.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814164070454,
+          "position": 3,
+          "src": "/fotos/43814164070454.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814158532662,
+          "position": 4,
+          "src": "/fotos/43814158532662.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43764864745526,
+          "position": 5,
+          "src": "/fotos/43764864745526.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814134153270,
+          "position": 6,
+          "src": "/fotos/43814134153270.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814151454774,
+          "position": 7,
+          "src": "/fotos/43814151454774.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814148112438,
+          "position": 8,
+          "src": "/fotos/43814148112438.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43814128844854,
+          "position": 9,
+          "src": "/fotos/43814128844854.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722453385270,
+          "position": 10,
+          "src": "/fotos/43722453385270.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43774029430838,
+          "position": 11,
+          "src": "/fotos/43774029430838.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43774023925814,
+          "position": 12,
+          "src": "/fotos/43774023925814.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43812937203766,
+          "position": 13,
+          "src": "/fotos/43812937203766.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43812944478262,
+          "position": 14,
+          "src": "/fotos/43812944478262.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43812940742710,
+          "position": 15,
+          "src": "/fotos/43812940742710.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Nude",
+            "Black",
+            "Avocado Green",
+            "Silver Grey",
+            "Pink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10029526712374,
+      "title": "Nuve Boot Socks — Extra Pair",
+      "handle": "nuve-boot-socks-extra-pair",
+      "body_html": "<p>One extra pair of Nuve Boot Socks. Slim knee-high ribbed knit, in White, Black or Beige.</p>",
+      "vendor": "Nuve",
+      "product_type": "Socks",
+      "tags": [],
+      "variants": [
+        {
+          "id": 49663438749750,
+          "title": "White",
+          "option1": "White",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43670361538614
+          },
+          "available": true,
+          "price": "14.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49663439798326,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43670361571382
+          },
+          "available": true,
+          "price": "14.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49663439831094,
+          "title": "Beige",
+          "option1": "Beige",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43670361604150
+          },
+          "available": true,
+          "price": "14.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        }
+      ],
+      "images": [
+        {
+          "id": 43669556920374,
+          "position": 1,
+          "src": "/fotos/43669556920374.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43670361538614,
+          "position": 2,
+          "src": "/fotos/43670361538614.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43670361571382,
+          "position": 3,
+          "src": "/fotos/43670361571382.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43670361604150,
+          "position": 4,
+          "src": "/fotos/43670361604150.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "White",
+            "Black",
+            "Beige"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10020475469878,
+      "title": "Nuve Vintage Knit Socks – Cable Knit Knee-High Socks",
+      "handle": "nuve-vintage-knit-socks-sauce",
+      "body_html": "<p>Knee-high socks in a raised cable and diamond knit, with a wide ribbed cuff. One size. Pick your colors.</p><ul>\n<li>Cable and diamond pattern</li>\n<li>Wide ribbed cuff</li>\n<li>Reaches just below the knee</li>\n<li>Choose the color of every pair</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Socks",
+      "tags": [
+        "sauce",
+        "socks"
+      ],
+      "variants": [
+        {
+          "id": 49624674566198,
+          "title": "Cream",
+          "option1": "Cream",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-VKSOCKS-CREAM",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43722355277878
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49624674533430,
+          "title": "Beige",
+          "option1": "Beige",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-VKSOCKS-BEIGE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43722351247414
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49624674500662,
+          "title": "Taupe",
+          "option1": "Taupe",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-VKSOCKS-TAUPE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43722379296822
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49624674467894,
+          "title": "Coffee",
+          "option1": "Coffee",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-VKSOCKS-COFFEE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43722354196534
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49624674435126,
+          "title": "Grey",
+          "option1": "Grey",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-VKSOCKS-GREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43722367598646
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49624674402358,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-VKSOCKS-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43722352656438
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        }
+      ],
+      "images": [
+        {
+          "id": 43722547691574,
+          "position": 1,
+          "src": "/fotos/43722547691574.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722348724278,
+          "position": 2,
+          "src": "/fotos/43722348724278.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722390077494,
+          "position": 3,
+          "src": "/fotos/43722390077494.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722387849270,
+          "position": 4,
+          "src": "/fotos/43722387849270.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722345742390,
+          "position": 5,
+          "src": "/fotos/43722345742390.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722386473014,
+          "position": 6,
+          "src": "/fotos/43722386473014.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722347511862,
+          "position": 7,
+          "src": "/fotos/43722347511862.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722388865078,
+          "position": 8,
+          "src": "/fotos/43722388865078.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722352656438,
+          "position": 9,
+          "src": "/fotos/43722352656438.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722367598646,
+          "position": 10,
+          "src": "/fotos/43722367598646.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722354196534,
+          "position": 11,
+          "src": "/fotos/43722354196534.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722379296822,
+          "position": 12,
+          "src": "/fotos/43722379296822.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722351247414,
+          "position": 13,
+          "src": "/fotos/43722351247414.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43722355277878,
+          "position": 14,
+          "src": "/fotos/43722355277878.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Cream",
+            "Beige",
+            "Taupe",
+            "Coffee",
+            "Grey",
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9990153601078,
+      "title": "Nuve First Steps Grippy Socks",
+      "handle": "nuve-first-steps-grippy-socks-sauce",
+      "body_html": "<p>Grippy baby socks with grip pads across the whole sole and a cuff that keeps them on wiggly feet.</p><ul>\n<li>Grip from heel to toes: grip pads cover the whole sole</li>\n<li>Stay on wiggly feet: a snug ankle cuff</li>\n<li>6 animal faces</li>\n<li>Sizes 0 to 4 years · packs of 2 pairs</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Baby Socks",
+      "tags": [
+        "baby-socks",
+        "sauce"
+      ],
+      "variants": [
+        {
+          "id": 49601222279222,
+          "title": "0–1 year / 4 pairs",
+          "option1": "0–1 year",
+          "option2": "4 pairs",
+          "option3": null,
+          "sku": "NUVE-FIRSTSTEPS-2P-0-1",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43594622140470
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": "59.98",
+          "position": 1
+        },
+        {
+          "id": 49601222311990,
+          "title": "1–2 years / 4 pairs",
+          "option1": "1–2 years",
+          "option2": "4 pairs",
+          "option3": null,
+          "sku": "HZ32000P-002",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43594622140470
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": "59.98",
+          "position": 2
+        },
+        {
+          "id": 49601222344758,
+          "title": "2–4 years / 4 pairs",
+          "option1": "2–4 years",
+          "option2": "4 pairs",
+          "option3": null,
+          "sku": "NUVE-FIRSTSTEPS-2P-2-4",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43594622140470
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": "59.98",
+          "position": 3
+        },
+        {
+          "id": 49514577002550,
+          "title": "0–1 year / 3 pairs",
+          "option1": "0–1 year",
+          "option2": "3 pairs",
+          "option3": null,
+          "sku": "NUVE-FIRSTSTEPS-3P-0-1",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43291831107638
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49514577068086,
+          "title": "1–2 years / 3 pairs",
+          "option1": "1–2 years",
+          "option2": "3 pairs",
+          "option3": null,
+          "sku": "NUVE-FIRSTSTEPS-3P-1-2",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43291831107638
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49514577133622,
+          "title": "2–4 years / 3 pairs",
+          "option1": "2–4 years",
+          "option2": "3 pairs",
+          "option3": null,
+          "sku": "NUVE-FIRSTSTEPS-3P-2-3",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43291831107638
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49701641551926,
+          "title": "0–1 year / 2 pairs",
+          "option1": "0–1 year",
+          "option2": "2 pairs",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43492188028982
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": "59.98",
+          "position": 7
+        },
+        {
+          "id": 49701641584694,
+          "title": "1–2 years / 2 pairs",
+          "option1": "1–2 years",
+          "option2": "2 pairs",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43492188028982
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": "59.98",
+          "position": 8
+        },
+        {
+          "id": 49701641617462,
+          "title": "2–4 years / 2 pairs",
+          "option1": "2–4 years",
+          "option2": "2 pairs",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43492188028982
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": "59.98",
+          "position": 9
+        }
+      ],
+      "images": [
+        {
+          "id": 43594626891830,
+          "position": 1,
+          "src": "/fotos/43594626891830.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43278782955574,
+          "position": 2,
+          "src": "/fotos/43278782955574.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43595080335414,
+          "position": 3,
+          "src": "/fotos/43595080335414.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43595081547830,
+          "position": 4,
+          "src": "/fotos/43595081547830.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43491850354742,
+          "position": 5,
+          "src": "/fotos/43491850354742.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43278784921654,
+          "position": 6,
+          "src": "/fotos/43278784921654.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43595084103734,
+          "position": 7,
+          "src": "/fotos/43595084103734.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43595089018934,
+          "position": 8,
+          "src": "/fotos/43595089018934.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43594623516726,
+          "position": 9,
+          "src": "/fotos/43594623516726.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43291831107638,
+          "position": 10,
+          "src": "/fotos/43291831107638.webp",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 43492188028982,
+          "position": 11,
+          "src": "/fotos/43492188028982.webp",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "id": 43594622140470,
+          "position": 12,
+          "src": "/fotos/43594622140470.webp",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "0–1 year",
+            "1–2 years",
+            "2–4 years"
+          ]
+        },
+        {
+          "name": "Pack",
+          "position": 2,
+          "values": [
+            "4 pairs",
+            "3 pairs",
+            "2 pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9990167461942,
+      "title": "Nuve Boot Socks – Slim Knee-High Socks",
+      "handle": "nuve-boot-socks-sauce",
+      "body_html": "<p>Slim knee-high socks made for boots, in a thick ribbed knit.</p><ul>\n<li>A clean line of knit above the boot</li>\n<li>Slim fit inside the shaft</li>\n<li>Thick, cozy knit</li>\n<li>3 colors: White, Black, Beige</li>\n<li>Machine washable</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Socks",
+      "tags": [
+        "panier-nebuliser-design",
+        "sauce",
+        "socks"
+      ],
+      "variants": [
+        {
+          "id": 49514610458678,
+          "title": "Mix",
+          "option1": "Mix",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-BOOTSOCKS-MIX",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49514610491446,
+          "title": "White",
+          "option1": "White",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-BOOTSOCKS-WHITE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43293798301750
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49514610524214,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-BOOTSOCKS-BLACK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43293801152566
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49514610556982,
+          "title": "Beige",
+          "option1": "Beige",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-BOOTSOCKS-BEIGE",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43295322374198
+          },
+          "available": true,
+          "price": "29.99",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        }
+      ],
+      "images": [
+        {
+          "id": 43293791649846,
+          "position": 1,
+          "src": "/fotos/43293791649846.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43278879621174,
+          "position": 2,
+          "src": "/fotos/43278879621174.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43278874214454,
+          "position": 3,
+          "src": "/fotos/43278874214454.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43294908776502,
+          "position": 4,
+          "src": "/fotos/43294908776502.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43278875557942,
+          "position": 5,
+          "src": "/fotos/43278875557942.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43491636871222,
+          "position": 6,
+          "src": "/fotos/43491636871222.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43293798301750,
+          "position": 7,
+          "src": "/fotos/43293798301750.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43293801152566,
+          "position": 8,
+          "src": "/fotos/43293801152566.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43295322374198,
+          "position": 9,
+          "src": "/fotos/43295322374198.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Mix",
+            "White",
+            "Black",
+            "Beige"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9988821811254,
+      "title": "Nuve Web Knit Beanies",
+      "handle": "nuve-web-knit-beanies-sauce",
+      "body_html": "<p>A short knit beanie with a web worked into the knit. A graphic detail for a clean outfit, for him or her.</p><ul>\n<li>Web in the knit</li>\n<li>Sold by the beanie: black with a white or red web, or white with a black web</li>\n<li>Unisex, one stretch size</li>\n<li>Buy 2, Get 1 Free: pick each color</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Beanies",
+      "tags": [
+        "beanies",
+        "sauce"
+      ],
+      "variants": [
+        {
+          "id": 49510341607478,
+          "title": "Classic Trio",
+          "option1": "Classic Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-CLASSIC",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 1
+        },
+        {
+          "id": 49510341640246,
+          "title": "Blush Trio",
+          "option1": "Blush Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-BLUSH",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 2
+        },
+        {
+          "id": 49510341673014,
+          "title": "Cherry Blush Trio",
+          "option1": "Cherry Blush Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-CHERRYBLUSH",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 3
+        },
+        {
+          "id": 49510341705782,
+          "title": "Cobalt Trio",
+          "option1": "Cobalt Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-COBALT",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 4
+        },
+        {
+          "id": 49510341738550,
+          "title": "Silver Web Trio",
+          "option1": "Silver Web Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-SILVERWEB",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49510341771318,
+          "title": "Midnight Trio",
+          "option1": "Midnight Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-MIDNIGHT",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49510341804086,
+          "title": "Grey Trio",
+          "option1": "Grey Trio",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-GREY",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "29.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49533632446518,
+          "title": "Black, White Web",
+          "option1": "Black, White Web",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-1-BKWH",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43489242284086
+          },
+          "available": true,
+          "price": "24.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 8
+        },
+        {
+          "id": 49533632479286,
+          "title": "Black, Red Web",
+          "option1": "Black, Red Web",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-1-BKRD",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43489250508854
+          },
+          "available": true,
+          "price": "24.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 9
+        },
+        {
+          "id": 49533632512054,
+          "title": "White, Black Web",
+          "option1": "White, Black Web",
+          "option2": null,
+          "option3": null,
+          "sku": "NUVE-WEBKNIT-1-WHBK",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43489250574390
+          },
+          "available": true,
+          "price": "24.95",
+          "grams": 0,
+          "compare_at_price": "39.95",
+          "position": 10
+        }
+      ],
+      "images": [
+        {
+          "id": 43491273932854,
+          "position": 1,
+          "src": "/fotos/43491273932854.webp",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "id": 43489198374966,
+          "position": 2,
+          "src": "/fotos/43489198374966.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489206632502,
+          "position": 3,
+          "src": "/fotos/43489206632502.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489206763574,
+          "position": 4,
+          "src": "/fotos/43489206763574.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489215676470,
+          "position": 5,
+          "src": "/fotos/43489215676470.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489225015350,
+          "position": 6,
+          "src": "/fotos/43489225015350.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489225048118,
+          "position": 7,
+          "src": "/fotos/43489225048118.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489233272886,
+          "position": 8,
+          "src": "/fotos/43489233272886.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489233371190,
+          "position": 9,
+          "src": "/fotos/43489233371190.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489242251318,
+          "position": 10,
+          "src": "/fotos/43489242251318.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489242284086,
+          "position": 11,
+          "src": "/fotos/43489242284086.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489250508854,
+          "position": 12,
+          "src": "/fotos/43489250508854.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 43489250574390,
+          "position": 13,
+          "src": "/fotos/43489250574390.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Classic Trio",
+            "Blush Trio",
+            "Cherry Blush Trio",
+            "Cobalt Trio",
+            "Silver Web Trio",
+            "Midnight Trio",
+            "Grey Trio",
+            "Black, White Web",
+            "Black, Red Web",
+            "White, Black Web"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9974653222966,
+      "title": "Nuve Oversized Zip Hoodie",
+      "handle": "nuve-oversized-zip-hoodie-sauce",
+      "body_html": "<p>The oversized zip hoodie with a giant zipper you can grab with one finger, even with gloves on. Zip it all the way up and the high neck covers your chin, with a roomy hood right behind it.</p><ul>\n<li>Giant zipper with chunky teeth, from hem to chin</li>\n<li>Big ring pull: one finger, gloves on or off</li>\n<li>High neck + roomy hood</li>\n<li>Two kangaroo pockets, ribbed cuffs and hem</li>\n<li>Oversized fit · Sizes S to XXL · Black, Rose Red, Pink, Yellow</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Hoodies",
+      "tags": [
+        "hoodies",
+        "sauce"
+      ],
+      "variants": [
+        {
+          "id": 49510047842358,
+          "title": "Black / S",
+          "option1": "Black",
+          "option2": "S",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-BLACK-S",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273239199798
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49462705684534,
+          "title": "Black / M",
+          "option1": "Black",
+          "option2": "M",
+          "option3": null,
+          "sku": "14:193;5:361386",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273239199798
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49462705651766,
+          "title": "Black / L",
+          "option1": "Black",
+          "option2": "L",
+          "option3": null,
+          "sku": "14:193;5:361385",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273239199798
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49462705750070,
+          "title": "Black / XL",
+          "option1": "Black",
+          "option2": "XL",
+          "option3": null,
+          "sku": "14:193;5:100014065",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273239199798
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49462705717302,
+          "title": "Black / XXL",
+          "option1": "Black",
+          "option2": "XXL",
+          "option3": null,
+          "sku": "14:193;5:4182",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273239199798
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49510047875126,
+          "title": "Rose Red / S",
+          "option1": "Rose Red",
+          "option2": "S",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-ROSERED-S",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273261023286
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49510047907894,
+          "title": "Rose Red / M",
+          "option1": "Rose Red",
+          "option2": "M",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-ROSERED-M",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273261023286
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49510047940662,
+          "title": "Rose Red / L",
+          "option1": "Rose Red",
+          "option2": "L",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-ROSERED-L",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273261023286
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 8
+        },
+        {
+          "id": 49510047973430,
+          "title": "Rose Red / XL",
+          "option1": "Rose Red",
+          "option2": "XL",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-ROSERED-XL",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273261023286
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 9
+        },
+        {
+          "id": 49510048006198,
+          "title": "Rose Red / XXL",
+          "option1": "Rose Red",
+          "option2": "XXL",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-ROSERED-XXL",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273261023286
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 10
+        },
+        {
+          "id": 49510048038966,
+          "title": "Pink / S",
+          "option1": "Pink",
+          "option2": "S",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-PINK-S",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273251881014
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 11
+        },
+        {
+          "id": 49510048071734,
+          "title": "Pink / M",
+          "option1": "Pink",
+          "option2": "M",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-PINK-M",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273251881014
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 12
+        },
+        {
+          "id": 49510048104502,
+          "title": "Pink / L",
+          "option1": "Pink",
+          "option2": "L",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-PINK-L",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273251881014
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 13
+        },
+        {
+          "id": 49510048137270,
+          "title": "Pink / XL",
+          "option1": "Pink",
+          "option2": "XL",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-PINK-XL",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273251881014
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 14
+        },
+        {
+          "id": 49510048170038,
+          "title": "Pink / XXL",
+          "option1": "Pink",
+          "option2": "XXL",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-PINK-XXL",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273251881014
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 15
+        },
+        {
+          "id": 49510048202806,
+          "title": "Yellow / S",
+          "option1": "Yellow",
+          "option2": "S",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-YELLOW-S",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273263513654
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 16
+        },
+        {
+          "id": 49510048235574,
+          "title": "Yellow / M",
+          "option1": "Yellow",
+          "option2": "M",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-YELLOW-M",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273263513654
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 17
+        },
+        {
+          "id": 49510048268342,
+          "title": "Yellow / L",
+          "option1": "Yellow",
+          "option2": "L",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-YELLOW-L",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273263513654
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 18
+        },
+        {
+          "id": 49510048301110,
+          "title": "Yellow / XL",
+          "option1": "Yellow",
+          "option2": "XL",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-YELLOW-XL",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273263513654
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 19
+        },
+        {
+          "id": 49510048333878,
+          "title": "Yellow / XXL",
+          "option1": "Yellow",
+          "option2": "XXL",
+          "option3": null,
+          "sku": "NUVE-ZIPHOODIE-YELLOW-XXL",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43273263513654
+          },
+          "available": true,
+          "price": "49.95",
+          "grams": 600,
+          "compare_at_price": null,
+          "position": 20
+        }
+      ],
+      "images": [
+        {
+          "id": 43273256435766,
+          "position": 1,
+          "src": "/fotos/43273256435766.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273235431478,
+          "position": 2,
+          "src": "/fotos/43273235431478.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273243492406,
+          "position": 3,
+          "src": "/fotos/43273243492406.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273245982774,
+          "position": 4,
+          "src": "/fotos/43273245982774.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273253584950,
+          "position": 5,
+          "src": "/fotos/43273253584950.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43295960563766,
+          "position": 6,
+          "src": "/fotos/43295960563766.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273248145462,
+          "position": 7,
+          "src": "/fotos/43273248145462.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43293748363318,
+          "position": 8,
+          "src": "/fotos/43293748363318.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273239199798,
+          "position": 9,
+          "src": "/fotos/43273239199798.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273261023286,
+          "position": 10,
+          "src": "/fotos/43273261023286.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273251881014,
+          "position": 11,
+          "src": "/fotos/43273251881014.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43273263513654,
+          "position": 12,
+          "src": "/fotos/43273263513654.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black",
+            "Rose Red",
+            "Pink",
+            "Yellow"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9988536565814,
+      "title": "Nuve Fold Over Sweatpants",
+      "handle": "nuve-fold-over-sweatpants-sauce",
+      "body_html": "<p>Cotton sweatpants with a wide, flat waistband you can wear high or fold down, and a rounded barrel leg that keeps the volume shaped, not sloppy. Jogger comfort that still looks put-together, from the sofa to errands.</p><ul>\n<li>Two rises in one: band up for a higher line, or folded down to sit on the hips</li>\n<li>Wide, flat band that marks your waist</li>\n<li>Drawstring and two side pockets</li>\n<li>85% cotton, 15% polyester</li>\n<li>Sizes XS to XL · Heather Grey, Light Grey, Black, Coffee</li>\n</ul>",
+      "vendor": "Nuve",
+      "product_type": "Pants",
+      "tags": [
+        "pants",
+        "sauce"
+      ],
+      "variants": [
+        {
+          "id": 49509759615030,
+          "title": "Heather Grey / XS",
+          "option1": "Heather Grey",
+          "option2": "XS",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272782741558
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 1
+        },
+        {
+          "id": 49509759647798,
+          "title": "Heather Grey / S",
+          "option1": "Heather Grey",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272782741558
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 2
+        },
+        {
+          "id": 49509759680566,
+          "title": "Heather Grey / M",
+          "option1": "Heather Grey",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272782741558
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 3
+        },
+        {
+          "id": 49509759713334,
+          "title": "Heather Grey / L",
+          "option1": "Heather Grey",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272782741558
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 4
+        },
+        {
+          "id": 49509759746102,
+          "title": "Heather Grey / XL",
+          "option1": "Heather Grey",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272782741558
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 5
+        },
+        {
+          "id": 49509759778870,
+          "title": "Light Grey / XS",
+          "option1": "Light Grey",
+          "option2": "XS",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272785166390
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 6
+        },
+        {
+          "id": 49509759811638,
+          "title": "Light Grey / S",
+          "option1": "Light Grey",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272785166390
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 7
+        },
+        {
+          "id": 49509759844406,
+          "title": "Light Grey / M",
+          "option1": "Light Grey",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272785166390
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 8
+        },
+        {
+          "id": 49509759877174,
+          "title": "Light Grey / L",
+          "option1": "Light Grey",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272785166390
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 9
+        },
+        {
+          "id": 49509759909942,
+          "title": "Light Grey / XL",
+          "option1": "Light Grey",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272785166390
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 10
+        },
+        {
+          "id": 49509759942710,
+          "title": "Black / XS",
+          "option1": "Black",
+          "option2": "XS",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272620212278
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 11
+        },
+        {
+          "id": 49509759975478,
+          "title": "Black / S",
+          "option1": "Black",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272620212278
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 12
+        },
+        {
+          "id": 49509760008246,
+          "title": "Black / M",
+          "option1": "Black",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272620212278
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 13
+        },
+        {
+          "id": 49509760041014,
+          "title": "Black / L",
+          "option1": "Black",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272620212278
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 14
+        },
+        {
+          "id": 49509760073782,
+          "title": "Black / XL",
+          "option1": "Black",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272620212278
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 15
+        },
+        {
+          "id": 49509760106550,
+          "title": "Coffee / XS",
+          "option1": "Coffee",
+          "option2": "XS",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272628109366
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 16
+        },
+        {
+          "id": 49509760139318,
+          "title": "Coffee / S",
+          "option1": "Coffee",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272628109366
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 17
+        },
+        {
+          "id": 49509760172086,
+          "title": "Coffee / M",
+          "option1": "Coffee",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272628109366
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 18
+        },
+        {
+          "id": 49509760204854,
+          "title": "Coffee / L",
+          "option1": "Coffee",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272628109366
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 19
+        },
+        {
+          "id": 49509760237622,
+          "title": "Coffee / XL",
+          "option1": "Coffee",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 43272628109366
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": "59.95",
+          "position": 20
+        }
+      ],
+      "images": [
+        {
+          "id": 43295889555510,
+          "position": 1,
+          "src": "/fotos/43295889555510.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272770027574,
+          "position": 2,
+          "src": "/fotos/43272770027574.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272764653622,
+          "position": 3,
+          "src": "/fotos/43272764653622.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272787951670,
+          "position": 4,
+          "src": "/fotos/43272787951670.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272792047670,
+          "position": 5,
+          "src": "/fotos/43272792047670.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272797061174,
+          "position": 6,
+          "src": "/fotos/43272797061174.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272813576246,
+          "position": 7,
+          "src": "/fotos/43272813576246.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272794636342,
+          "position": 8,
+          "src": "/fotos/43272794636342.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272766521398,
+          "position": 9,
+          "src": "/fotos/43272766521398.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43294906974262,
+          "position": 10,
+          "src": "/fotos/43294906974262.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272782741558,
+          "position": 11,
+          "src": "/fotos/43272782741558.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272785166390,
+          "position": 12,
+          "src": "/fotos/43272785166390.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272620212278,
+          "position": 13,
+          "src": "/fotos/43272620212278.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43272628109366,
+          "position": 14,
+          "src": "/fotos/43272628109366.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Heather Grey",
+            "Light Grey",
+            "Black",
+            "Coffee"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9880237703222,
+      "title": "Nuve Leopard Poncho Sweater",
+      "handle": "nuve-leopard-poncho-sweater-sauce",
+      "body_html": "<p>A chunky leopard-knit poncho sweater with a fold-over turtleneck, a cape that falls past your tummy and hips into a pointed hem, and real knit sleeves with ribbed cuffs underneath. Wear it with slim jeans and boots for an easy holiday look. Real sizes from S to 6XL, with a size guide in inches. Three colors: coffee, black &amp; gray and blue leopard.</p>",
+      "vendor": "Nuve",
+      "product_type": "Knitwear",
+      "tags": [
+        "knitwear",
+        "sauce"
+      ],
+      "variants": [
+        {
+          "id": 49243390705718,
+          "title": "Coffee Leopard / S",
+          "option1": "Coffee Leopard",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1
+        },
+        {
+          "id": 49243390738486,
+          "title": "Coffee Leopard / M",
+          "option1": "Coffee Leopard",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 2
+        },
+        {
+          "id": 49243390771254,
+          "title": "Coffee Leopard / L",
+          "option1": "Coffee Leopard",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 3
+        },
+        {
+          "id": 49243390804022,
+          "title": "Coffee Leopard / XL",
+          "option1": "Coffee Leopard",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 4
+        },
+        {
+          "id": 49243390836790,
+          "title": "Coffee Leopard / 2XL",
+          "option1": "Coffee Leopard",
+          "option2": "2XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 5
+        },
+        {
+          "id": 49243390869558,
+          "title": "Coffee Leopard / 3XL",
+          "option1": "Coffee Leopard",
+          "option2": "3XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 6
+        },
+        {
+          "id": 49243390902326,
+          "title": "Coffee Leopard / 4XL",
+          "option1": "Coffee Leopard",
+          "option2": "4XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 7
+        },
+        {
+          "id": 49243390935094,
+          "title": "Coffee Leopard / 5XL",
+          "option1": "Coffee Leopard",
+          "option2": "5XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 8
+        },
+        {
+          "id": 49243390967862,
+          "title": "Coffee Leopard / 6XL",
+          "option1": "Coffee Leopard",
+          "option2": "6XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949884706870
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 9
+        },
+        {
+          "id": 49243391000630,
+          "title": "Black & Gray Leopard / S",
+          "option1": "Black & Gray Leopard",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 10
+        },
+        {
+          "id": 49243391033398,
+          "title": "Black & Gray Leopard / M",
+          "option1": "Black & Gray Leopard",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 11
+        },
+        {
+          "id": 49243391066166,
+          "title": "Black & Gray Leopard / L",
+          "option1": "Black & Gray Leopard",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 12
+        },
+        {
+          "id": 49243391098934,
+          "title": "Black & Gray Leopard / XL",
+          "option1": "Black & Gray Leopard",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 13
+        },
+        {
+          "id": 49243391131702,
+          "title": "Black & Gray Leopard / 2XL",
+          "option1": "Black & Gray Leopard",
+          "option2": "2XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 14
+        },
+        {
+          "id": 49243391164470,
+          "title": "Black & Gray Leopard / 3XL",
+          "option1": "Black & Gray Leopard",
+          "option2": "3XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 15
+        },
+        {
+          "id": 49243391197238,
+          "title": "Black & Gray Leopard / 4XL",
+          "option1": "Black & Gray Leopard",
+          "option2": "4XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 16
+        },
+        {
+          "id": 49243391230006,
+          "title": "Black & Gray Leopard / 5XL",
+          "option1": "Black & Gray Leopard",
+          "option2": "5XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 17
+        },
+        {
+          "id": 49243391262774,
+          "title": "Black & Gray Leopard / 6XL",
+          "option1": "Black & Gray Leopard",
+          "option2": "6XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949862129718
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 18
+        },
+        {
+          "id": 49243391295542,
+          "title": "Blue Leopard / S",
+          "option1": "Blue Leopard",
+          "option2": "S",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 19
+        },
+        {
+          "id": 49243391328310,
+          "title": "Blue Leopard / M",
+          "option1": "Blue Leopard",
+          "option2": "M",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 20
+        },
+        {
+          "id": 49243391361078,
+          "title": "Blue Leopard / L",
+          "option1": "Blue Leopard",
+          "option2": "L",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 21
+        },
+        {
+          "id": 49243391393846,
+          "title": "Blue Leopard / XL",
+          "option1": "Blue Leopard",
+          "option2": "XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 22
+        },
+        {
+          "id": 49243391426614,
+          "title": "Blue Leopard / 2XL",
+          "option1": "Blue Leopard",
+          "option2": "2XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 23
+        },
+        {
+          "id": 49243391459382,
+          "title": "Blue Leopard / 3XL",
+          "option1": "Blue Leopard",
+          "option2": "3XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 24
+        },
+        {
+          "id": 49243391492150,
+          "title": "Blue Leopard / 4XL",
+          "option1": "Blue Leopard",
+          "option2": "4XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 25
+        },
+        {
+          "id": 49243391524918,
+          "title": "Blue Leopard / 5XL",
+          "option1": "Blue Leopard",
+          "option2": "5XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 26
+        },
+        {
+          "id": 49243391557686,
+          "title": "Blue Leopard / 6XL",
+          "option1": "Blue Leopard",
+          "option2": "6XL",
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 42949873008694
+          },
+          "available": true,
+          "price": "44.95",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 27
+        }
+      ],
+      "images": [
+        {
+          "id": 42949662900278,
+          "position": 1,
+          "src": "/fotos/42949662900278.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949676498998,
+          "position": 2,
+          "src": "/fotos/42949676498998.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949690294326,
+          "position": 3,
+          "src": "/fotos/42949690294326.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949703729206,
+          "position": 4,
+          "src": "/fotos/42949703729206.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 43491145908278,
+          "position": 5,
+          "src": "/fotos/43491145908278.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949731647542,
+          "position": 6,
+          "src": "/fotos/42949731647542.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949744754742,
+          "position": 7,
+          "src": "/fotos/42949744754742.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949759533110,
+          "position": 8,
+          "src": "/fotos/42949759533110.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949773721654,
+          "position": 9,
+          "src": "/fotos/42949773721654.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949884706870,
+          "position": 10,
+          "src": "/fotos/42949884706870.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949862129718,
+          "position": 11,
+          "src": "/fotos/42949862129718.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "id": 42949873008694,
+          "position": 12,
+          "src": "/fotos/42949873008694.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Coffee Leopard",
+            "Black & Gray Leopard",
+            "Blue Leopard"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL",
+            "5XL",
+            "6XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9712398467126,
+      "title": "Nuve Nebulizer Carrying Case (Free Gift with Nuve Nebulizer V2)",
+      "handle": "nuve-nebuliser-v2-gift-carrying-case",
+      "body_html": null,
+      "vendor": "Nuve",
+      "product_type": "Gift",
+      "tags": [
+        "collection-hidden",
+        "gift",
+        "gift-solo",
+        "gift:nuve-nebuliser-v2-listicle"
+      ],
+      "variants": [
+        {
+          "id": 48731829633078,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "0.00",
+          "grams": 0,
+          "compare_at_price": "19.95",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 42509734510646,
+          "position": 1,
+          "src": "/fotos/42509734510646.webp",
+          "width": 1000,
+          "height": 999
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9712398401590,
+      "title": "Nuve Nebulizer Pure Replacement Kit (Free Gift with Nuve Nebulizer V2)",
+      "handle": "nuve-nebuliser-v2-gift-replacement-kit",
+      "body_html": null,
+      "vendor": "Nuve",
+      "product_type": "Gift",
+      "tags": [
+        "collection-hidden",
+        "gift",
+        "gift-solo",
+        "gift:nuve-nebuliser-v2-listicle"
+      ],
+      "variants": [
+        {
+          "id": 48731827241014,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "0.00",
+          "grams": 0,
+          "compare_at_price": "9.95",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 42509735919670,
+          "position": 1,
+          "src": "/fotos/42509735919670.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9712398270518,
+      "title": "Nuve Nebulizer Replacement Mesh Head (Free Gift with Nuve Nebulizer V2)",
+      "handle": "nuve-nebuliser-v2-gift-mesh-head",
+      "body_html": null,
+      "vendor": "Nuve",
+      "product_type": "Gift",
+      "tags": [
+        "collection-hidden",
+        "gift",
+        "gift-solo",
+        "gift:nuve-nebuliser-v2-listicle"
+      ],
+      "variants": [
+        {
+          "id": 48731824783414,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "0.00",
+          "grams": 0,
+          "compare_at_price": "9.95",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 42509736935478,
+          "position": 1,
+          "src": "/fotos/42509736935478.webp",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9675698831414,
+      "title": "Nuve Nebulizer Replacement Head",
+      "handle": "nuve-nebuliser-replacement-head",
+      "body_html": "",
+      "vendor": "Nuve",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 48547679600694,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "9.95",
+          "grams": 0,
+          "compare_at_price": "15.90",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 42387457802294,
+          "position": 1,
+          "src": "/fotos/42387457802294.png",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9605895323702,
+      "title": "Nuve Nebulizer V2",
+      "handle": "nuve-nebuliser-v2",
+      "body_html": "<h1>Quiet Relief in a minute, Breathe Easy at Home</h1>",
+      "vendor": "Nuve",
+      "product_type": "",
+      "tags": [
+        "main",
+        "panier-nebuliser-design"
+      ],
+      "variants": [
+        {
+          "id": 48378410336310,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "14:865#Black",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 41132544131126
+          },
+          "available": true,
+          "price": "59.95",
+          "grams": 199,
+          "compare_at_price": null,
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 43270995279926,
+          "position": 1,
+          "src": "/fotos/43270995279926.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 43270995312694,
+          "position": 2,
+          "src": "/fotos/43270995312694.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498173571126,
+          "position": 3,
+          "src": "/fotos/41498173571126.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41185961148470,
+          "position": 4,
+          "src": "/fotos/41185961148470.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 41498067959862,
+          "position": 5,
+          "src": "/fotos/41498067959862.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498173603894,
+          "position": 6,
+          "src": "/fotos/41498173603894.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498206634038,
+          "position": 7,
+          "src": "/fotos/41498206634038.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498067927094,
+          "position": 8,
+          "src": "/fotos/41498067927094.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498173636662,
+          "position": 9,
+          "src": "/fotos/41498173636662.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498068025398,
+          "position": 10,
+          "src": "/fotos/41498068025398.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41132544131126,
+          "position": 11,
+          "src": "/fotos/41132544131126.webp",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9498736787510,
+      "title": "Nuve Micro Mist Pro Nebulizer",
+      "handle": "nuve-micro-mist-pro-nebuliser",
+      "body_html": "<h1>Quiet Relief in a Minute, Breathe Easy Anywhere you Go</h1>",
+      "vendor": "Nuve",
+      "product_type": "",
+      "tags": [
+        "main"
+      ],
+      "variants": [
+        {
+          "id": 48070732480566,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "14:151#White",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "39.95",
+          "grams": 144,
+          "compare_at_price": "11.82",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 41888291979318,
+          "position": 1,
+          "src": "/fotos/41888291979318.png",
+          "width": 1206,
+          "height": 1202
+        },
+        {
+          "id": 41888292241462,
+          "position": 2,
+          "src": "/fotos/41888292241462.png",
+          "width": 1208,
+          "height": 1204
+        },
+        {
+          "id": 41888292208694,
+          "position": 3,
+          "src": "/fotos/41888292208694.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "id": 41888292175926,
+          "position": 4,
+          "src": "/fotos/41888292175926.png",
+          "width": 1208,
+          "height": 1200
+        },
+        {
+          "id": 41888292110390,
+          "position": 5,
+          "src": "/fotos/41888292110390.png",
+          "width": 1194,
+          "height": 1198
+        },
+        {
+          "id": 41888292143158,
+          "position": 6,
+          "src": "/fotos/41888292143158.png",
+          "width": 1200,
+          "height": 1208
+        },
+        {
+          "id": 41888292077622,
+          "position": 7,
+          "src": "/fotos/41888292077622.png",
+          "width": 1198,
+          "height": 1212
+        },
+        {
+          "id": 41888292044854,
+          "position": 8,
+          "src": "/fotos/41888292044854.png",
+          "width": 1200,
+          "height": 1194
+        },
+        {
+          "id": 41888292012086,
+          "position": 9,
+          "src": "/fotos/41888292012086.png",
+          "width": 1212,
+          "height": 1204
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9296929194038,
+      "title": "NUVE Nebulizer - Pure Replacement Set",
+      "handle": "nebuliser-tubing-and-mask",
+      "body_html": "<p dir=\"ltr\">Your nebulizer works best with fresh, clean parts. <br>The NUVE Pure Replacement Set gives you everything you need to keep your therapy sessions hygienic, effective, and safe—so you can stay healthy long-term without interruption. <br><br>One universal kit. <br>All the parts you need. <br>Better health, no compromise.</p>",
+      "vendor": "Nuve",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 47646567104566,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "14:366107#1set",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "9.95",
+          "grams": 77,
+          "compare_at_price": "19.90",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 41421567852598,
+          "position": 1,
+          "src": "/fotos/41421567852598.png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 41421567885366,
+          "position": 2,
+          "src": "/fotos/41421567885366.png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 41421567918134,
+          "position": 3,
+          "src": "/fotos/41421567918134.png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 41421567787062,
+          "position": 4,
+          "src": "/fotos/41421567787062.png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 41421567819830,
+          "position": 5,
+          "src": "/fotos/41421567819830.png",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9204387315766,
+      "title": "Nuve Storage Case for Nebulizer",
+      "handle": "justlang-storage-case-for-mesh-nebulizer-medical-handheld-humidifier-silent-inhaler-inhalator-atomizer-adult-child",
+      "body_html": "<p>Case for Nebulizer</p>",
+      "vendor": "Nuve",
+      "product_type": "",
+      "tags": [
+        "main"
+      ],
+      "variants": [
+        {
+          "id": 47315319586870,
+          "title": "only box",
+          "option1": "only box",
+          "option2": null,
+          "option3": null,
+          "sku": "14:151#only box",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 41186248196150
+          },
+          "available": true,
+          "price": "19.95",
+          "grams": 88,
+          "compare_at_price": null,
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 41186248196150,
+          "position": 1,
+          "src": "/fotos/41186248196150.webp",
+          "width": 1000,
+          "height": 999
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "only box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9190265421878,
+      "title": "Nuve Nebulizer",
+      "handle": "mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier",
+      "body_html": "<h1>Quiet Relief in a minute, Breathe Easy at Home</h1>",
+      "vendor": "Nuve",
+      "product_type": "",
+      "tags": [
+        "main"
+      ],
+      "variants": [
+        {
+          "id": 47292679585846,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "14:865#Black",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": {
+            "id": 41132544131126
+          },
+          "available": true,
+          "price": "39.95",
+          "grams": 199,
+          "compare_at_price": "44.95",
+          "position": 1
+        }
+      ],
+      "images": [
+        {
+          "id": 41498173571126,
+          "position": 1,
+          "src": "/fotos/41498173571126.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41185961148470,
+          "position": 2,
+          "src": "/fotos/41185961148470.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 41498067959862,
+          "position": 3,
+          "src": "/fotos/41498067959862.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498173603894,
+          "position": 4,
+          "src": "/fotos/41498173603894.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498206634038,
+          "position": 5,
+          "src": "/fotos/41498206634038.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498067927094,
+          "position": 6,
+          "src": "/fotos/41498067927094.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498173636662,
+          "position": 7,
+          "src": "/fotos/41498173636662.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41498068025398,
+          "position": 8,
+          "src": "/fotos/41498068025398.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 41132544131126,
+          "position": 9,
+          "src": "/fotos/41132544131126.webp",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black"
+          ]
+        }
+      ]
+    }
+  ]
+}

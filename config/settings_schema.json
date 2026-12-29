@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Identidade Nuve",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logotipo"
+      },
+      {
+        "type": "product",
+        "id": "featured",
+        "label": "Produto em destaque"
+      },
+      {
+        "type": "text",
+        "id": "support",
+        "label": "E-mail de suporte",
+        "default": "contact@nuvesleep.com"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_sale",
+        "label": "Exibir campanha do backup",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "videos",
+        "label": "Ativar vídeos já enviados",
+        "default": false
+      },
+      {
+        "type": "url",
+        "id": "tracking",
+        "label": "Página de rastreamento"
+      },
+      {
+        "type": "color",
+        "id": "accent",
+        "label": "Cor de destaque",
+        "default": "#4e6a9a"
+      },
+      {
+        "type": "text",
+        "id": "company",
+        "label": "Razão social",
+        "default": "Nuve is a brand operated by Metabofit LC"
+      },
+      {
+        "type": "text",
+        "id": "address",
+        "label": "Endereço",
+        "default": "5830 E 2nd St, Ste 7000 #16697, Casper, WY 82609"
+      }
+    ]
+  },
+  {
+    "name": "Vídeos dos produtos",
+    "settings": [
+      {
+        "type": "video",
+        "id": "clip1",
+        "label": "nuve-35b75d525b22.mp4"
+      },
+      {
+        "type": "video",
+        "id": "clip2",
+        "label": "nuve-73f6352acd1f.mp4"
+      },
+      {
+        "type": "video",
+        "id": "clip3",
+        "label": "nuve-a26f8fe88eb3.mp4"
+      },
+      {
+        "type": "video",
+        "id": "clip4",
+        "label": "nuve-c2f16eb9259e.mp4"
+      },
+      {
+        "type": "video",
+        "id": "clip5",
+        "label": "nuve-f2089e446fa9.mp4"
+      },
+      {
+        "type": "video",
+        "id": "clip6",
+        "label": "nuve-fb75a449d85f.mp4"
+      }
+    ]
+  },
+  {
+    "name": "Kit e carrinho",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "nuve_offer",
+        "label": "Ativar kit com estojo grátis",
+        "default": false,
+        "info": "Ative após testar o desconto automático de 100% no estojo ao comprar o nebulizador."
+      },
+      {
+        "type": "number",
+        "id": "nuve_threshold",
+        "label": "Frete grátis a partir de",
+        "default": 100
+      },
+      {
+        "type": "checkbox",
+        "id": "nuve_timer",
+        "label": "Exibir reserva de cinco minutos",
+        "default": false,
+        "info": "O texto não bloqueia estoque. Ative apenas com um sistema de reserva real."
+      }
+    ]
+  }
+]

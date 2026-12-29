@@ -1,0 +1,45 @@
+NUVE  /  Kit do nebulizador e carrinho
+
+Produto em destaque
+/products/mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier
+Esta página é a que abre pelos botões da página inicial. O produto V2 é outro item.
+
+Como ativar a oferta na nova loja
+1. Importe Nuve-tema.zip como tema de teste e confira os produtos em Nuve-produtos.csv.
+   Se os produtos já existem, confira os valores abaixo no painel em vez de importar sobre eles.
+   A moeda de referência é USD. Confira o estoque, os canais e os identificadores de URL.
+   • Nuve Nebulizer — preço US$ 39,95 e preço de comparação US$ 44,95.
+   • Nuve Storage Case for Nebulizer — preço US$ 19,95. É o produto normal, não o brinde V2.
+   • NUVE Nebulizer - Pure Replacement Set — preço US$ 9,95 e comparação US$ 19,90.
+   • Nuve Nebulizer Replacement Head — preço US$ 9,95 e comparação US$ 15,90.
+   Não acumule outro desconto de US$ 5 no aparelho. Ele já está incluído no preço do CSV.
+   Quando estiverem revisados, disponibilize os quatro produtos no canal Loja virtual.
+2. No painel, em Descontos > Criar desconto > Compre X e leve Y, escolha o método
+   automático. Em X selecione 1 Nuve Nebulizer. Em Y selecione 1 Nuve Storage Case
+   for Nebulizer com valor grátis. Permita uma aplicação por aparelho, sem limitar
+   a uma vez por pedido se quiser permitir mais de um kit. Revise a combinação
+   com outros descontos. O tema envia os dois produtos e a Shopify concede o desconto.
+3. Em Personalizar > Configurações do tema > Kit e carrinho, marque Ativar kit com
+   estojo grátis. A opção começa desligada no ZIP para evitar cobranças indevidas.
+   Com ela desligada a compra padrão e o adicional de reposição ficam disponíveis.
+   A prévia local simula a promoção ativa. Se o estojo vier cobrado, aparece um aviso
+   e o botão do carrinho fica bloqueado. A regra real deve estar configurada na Shopify.
+4. Configure a tarifa de frete grátis no painel para os mercados atendidos. A indicação
+   do tema usa 100 unidades da moeda da vitrine por padrão. A barra não cria a tarifa.
+   O contador visual é opcional. Ative-o apenas se a reserva existir no sistema da loja.
+5. Faça pedidos de teste antes de publicar. Em USD, tanto o padrão quanto o kit com
+   estojo devem somar 39,95. Com reposição, 49,90. Com reposição e cabeçote, 59,85.
+   A prévia usa a soma de descontos da loja de referência. A comparação de catálogo
+   da reposição aparece na linha, sem somá-la novamente ao indicador de economia.
+   Teste o desconto com remoção de itens, múltiplas unidades e cupons.
+6. O botão de compra rápida dos kits encaminha os itens pelo carrinho para preservar
+   os acessórios. No pedido unitário, a loja pode exibir o pagamento acelerado nativo.
+   Shop Pay, cupons e checkout real dependem do painel. O botão roxo da prévia é uma
+   simulação sem pagamento. O formulário promocional externo de boas-vindas depende do app.
+   Os kits do produto em destaque não exigem Kaching. Não sobreponha outro seletor.
+   O formulário de kit está em snippets/nuve-kit.liquid. O carrinho está em sections/cart.liquid.
+   Estilos em assets/nuve-kits.css e ações em assets/nuve.js.
+
+Documentação da Shopify
+https://help.shopify.com/pt-BR/manual/discounts/discount-types/buy-x-get-y
+https://shopify.dev/docs/api/ajax/reference/cart

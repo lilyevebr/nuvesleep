@@ -1,0 +1,89 @@
+<section class="shopify-section section" id="shopify-section-template--24039714783286__custom_liquid_6qeWYd"><style>.section-template--24039714783286__custom_liquid_6qeWYd-padding {
+    padding-top: calc(0px * 0.75);
+    padding-bottom: calc(0px  * 0.75);
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-template--24039714783286__custom_liquid_6qeWYd-padding {
+      padding-top: 0px;
+      padding-bottom: 0px;
+    }
+  }</style><div class="color-background-1 gradient content-for-grouping always-display">
+<div class="section-template--24039714783286__custom_liquid_6qeWYd-padding">
+<div class="nuve-press">
+<div class="nuve-press__viewport">
+<div class="nuve-press__track"><img alt="Logo 1" class="nuve-press__logo" height="61" loading="lazy" src="{{ 'nuve-41beac086fac.webp' | asset_url }}" width="80"/>
+<img alt="Logo 2" class="nuve-press__logo" height="35" loading="lazy" src="{{ 'nuve-a874642d8e31.webp' | asset_url }}" width="240"/>
+<img alt="Logo 3" class="nuve-press__logo" height="61" loading="lazy" src="{{ 'nuve-3db448fc4d7c.webp' | asset_url }}" width="110"/>
+<img alt="Logo 4" class="nuve-press__logo" height="42" loading="lazy" src="{{ 'nuve-00b0824f42cc.webp' | asset_url }}" width="160"/>
+<img alt="Logo 5" class="nuve-press__logo" height="57" loading="lazy" src="{{ 'nuve-9ba423e5da63.webp' | asset_url }}" width="120"/>
+<img alt="Logo 6" class="nuve-press__logo" height="28" loading="lazy" src="{{ 'nuve-383207bd4153.webp' | asset_url }}" width="188"/>
+<img alt="Logo 7" class="nuve-press__logo" height="24" loading="lazy" src="{{ 'nuve-edc2a929747d.webp' | asset_url }}" width="160"/>
+<img alt="Logo 8" class="nuve-press__logo" height="46" loading="lazy" src="{{ 'nuve-f4d71811b735.webp' | asset_url }}" width="130"/>
+<img alt="Logo 9" class="nuve-press__logo" height="40" loading="lazy" src="{{ 'nuve-4058f8c009dc.webp' | asset_url }}" width="160"/>
+</div><div aria-hidden="true" class="nuve-press__track">
+<img alt="" class="nuve-press__logo" height="61" loading="lazy" src="{{ 'nuve-41beac086fac.webp' | asset_url }}" width="80"/>
+<img alt="" class="nuve-press__logo" height="35" loading="lazy" src="{{ 'nuve-a874642d8e31.webp' | asset_url }}" width="240"/>
+<img alt="" class="nuve-press__logo" height="61" loading="lazy" src="{{ 'nuve-3db448fc4d7c.webp' | asset_url }}" width="110"/>
+<img alt="" class="nuve-press__logo" height="42" loading="lazy" src="{{ 'nuve-00b0824f42cc.webp' | asset_url }}" width="160"/>
+<img alt="" class="nuve-press__logo" height="57" loading="lazy" src="{{ 'nuve-9ba423e5da63.webp' | asset_url }}" width="120"/>
+<img alt="" class="nuve-press__logo" height="28" loading="lazy" src="{{ 'nuve-383207bd4153.webp' | asset_url }}" width="188"/>
+<img alt="" class="nuve-press__logo" height="24" loading="lazy" src="{{ 'nuve-edc2a929747d.webp' | asset_url }}" width="160"/>
+<img alt="" class="nuve-press__logo" height="46" loading="lazy" src="{{ 'nuve-f4d71811b735.webp' | asset_url }}" width="130"/>
+<img alt="" class="nuve-press__logo" height="40" loading="lazy" src="{{ 'nuve-4058f8c009dc.webp' | asset_url }}" width="160"/>
+</div>
+</div>
+</div>
+<style>
+  .nuve-press{
+    --np-bg: #748BC0;
+    background: var(--np-bg);
+    padding: 22px 0;
+    overflow: hidden;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    box-sizing: border-box;
+  }
+  .nuve-press__viewport{
+    display: flex;
+    width: max-content;
+    animation: nuve-press-scroll 28s linear infinite;
+  }
+  .nuve-press__track{
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 48px;
+    padding-right: 48px;
+  }
+  .nuve-press__logo{
+    height: 22px;
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+    flex: none;
+    /* Force n'importe quel logo (même coloré ou noir) en blanc uni.
+       Retire cette ligne "filter" si tes fichiers sont déjà blancs. */
+    filter: brightness(0) invert(1);
+    opacity: 0.95;
+  }
+  @keyframes nuve-press-scroll{
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .nuve-press:hover .nuve-press__viewport{
+    animation-play-state: paused;
+  }
+  @media (max-width: 480px){
+    .nuve-press__track{ gap: 32px; padding-right: 32px; }
+    .nuve-press__logo{ height: 18px; max-width: 110px; }
+    .nuve-press__viewport{ animation-duration: 20s; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .nuve-press__viewport{ animation: none; }
+  }
+</style>
+</div>
+</div>
+</section>

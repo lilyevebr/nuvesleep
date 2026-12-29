@@ -1,0 +1,41 @@
+{% assign nuve_product = settings.featured | default: all_products['mesh-nebuliser-medical-silent-nebuliser-cough-compressor-for-children-adults-masked-asthma-inhaler-portable-humidifier'] %}
+{% assign nuve_link = nuve_product.url | default: routes.all_products_collection_url %}
+
+{% assign tracking = settings.tracking | default: '/pages/contact' %}
+{% capture nav %}
+{% if section.settings.menu != blank %}
+{% for item in section.settings.menu.links %}<a href="{{ item.url }}">{{ item.title | escape }}</a>{% endfor %}
+{% else %}
+<a href="{{ routes.root_url }}">Home</a><a href="{{ nuve_link }}">Our Nuve Nebulizer</a>
+<a href="{{ collections['bestsellers'].url | default: routes.all_products_collection_url }}">Bestsellers</a><a href="{{ tracking }}">Track My Order</a>
+{% endif %}
+{% endcapture %}
+<header class="nv-head"><nav class="nv-wide">{{ nav }}</nav>
+<details class="nv-mobile"><summary aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></summary><nav>{{ nav }}</nav></details>
+{% if product.handle contains '-sauce' %}<a class="nv-brand" href="{{ routes.root_url }}">NUVE.</a>{% else %}{% render 'logo', routes: routes, settings: settings, shop: shop %}{% endif %}
+<div class="nv-icons">
+<a class="nv-track" href="{{ tracking }}">TRACK MY ORDER</a>
+<a href="{{ routes.search_url }}" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.4"/><path d="m16 16 6 6"/></svg></a>
+{% if shop.customer_accounts_enabled %}<a class="nv-user" href="{{ routes.account_url }}" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.5"/><path d="M3 22a9 8 0 1 1 18 0z"/></svg></a>{% endif %}
+<a href="{{ routes.cart_url }}" aria-label="Cart" data-nv-cart><svg viewBox="0 0 24 24"><path d="M4 7h16l1 15H3zM8 9V6a4 4 0 0 1 8 0v3"/></svg><b id="nv-count" {% if cart.item_count == 0 %}hidden{% endif %}>{{ cart.item_count }}</b></a></div></header>
+{% if product.handle contains '-sauce' and settings.show_sale %}<div class="nv-ribbon">✳ &nbsp; {{ product.title | escape | upcase }} &nbsp; ✳ &nbsp; {{ section.settings.ribbon | escape }} &nbsp; ✳</div>{% endif %}
+<dialog id="nv-drawer" aria-label="Shopping cart"><button class="nv-close" type="button" aria-label="Close">×</button><div id="nv-lines"></div></dialog>
+
+{% schema %}
+{
+  "name": "Cabeçalho",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu"
+    },
+    {
+      "type": "text",
+      "id": "ribbon",
+      "label": "Faixa de vestuário",
+      "default": "BUY 2, GET 1 FREE"
+    }
+  ]
+}
+{% endschema %}

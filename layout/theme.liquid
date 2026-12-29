@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="{{ canonical_url }}">
+<title>{{ page_title | escape }}{% unless page_title contains shop.name %} – {{ shop.name | escape }}{% endunless %}</title>
+{% if page_description != blank %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+{{ content_for_header }}
+<style>:root{--nv-accent:{{ settings.accent }}}
+@font-face{font-family:Poppins;src:url({{ 'poppins-4.woff2' | asset_url }}) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url({{ 'poppins-7.woff2' | asset_url }}) format('woff2');font-weight:700;font-display:swap}</style>
+{{ 'nuve.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'nuve.js' | asset_url }}" defer></script>
+{% render 'fonts' %}{{ 'nuve-kits.css' | asset_url | stylesheet_tag }}
+</head>
+<body{% if product.handle contains '-sauce' %} class="nv-apparel"{% endif %}>
+<a class="nv-skip" href="#MainContent">Skip to content</a>
+{% unless product.handle contains '-sauce' %}{% section 'announcement' %}{% endunless %}
+{% section 'header' %}
+<main id="MainContent">{{ content_for_layout }}</main>
+{% section 'footer' %}
+</body></html>

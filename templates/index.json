@@ -1,0 +1,46 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "press": {
+      "type": "press",
+      "settings": {}
+    },
+    "benefits": {
+      "type": "benefits",
+      "settings": {}
+    },
+    "steps": {
+      "type": "steps",
+      "settings": {}
+    },
+    "featured": {
+      "type": "featured",
+      "settings": {}
+    },
+    "reviews": {
+      "type": "reviews",
+      "settings": {}
+    },
+    "story": {
+      "type": "story",
+      "settings": {}
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "press",
+    "benefits",
+    "steps",
+    "featured",
+    "reviews",
+    "story",
+    "faq"
+  ]
+}
